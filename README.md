@@ -1,41 +1,59 @@
 # Video Tools
 
-Программа для Windows для конвертации и объединения видео. Работает локально: файлы никуда не загружаются. Внутри используется ffmpeg, поэтому поддерживаются как популярные форматы, так и «неудобные» вроде `.mov`, `.mod`, `.moi`, `.mts`.
+**Русский** · **English** · **Deutsch** · **Español** · **中文**
+
+[Русский](#ru) · [English](#en) · [Deutsch](#de) · [Español](#es) · [中文](#zh)
+
+## Скриншоты · Screenshots · Screenshots · Capturas · 截图
+
+![Конвертация](screenshots/convert.png)
+*Конвертация · Conversion · Konvertierung · Conversión · 转换*
+
+![Объединение](screenshots/merge.png)
+*Объединение · Merging · Zusammenfügen · Unión · 合并*
+
+![Форматы и пресеты](screenshots/formats.png)
+*Форматы и пресеты · Formats and presets · Formate und Presets · Formatos y preajustes · 格式与预设*
+
+---
+
+<a id="ru"></a>
+## Русский
+
+**Video Tools** — настольная программа для Windows для конвертации и объединения видео. Вся обработка идёт локально: файлы никуда не загружаются. Внутри используется ffmpeg, поэтому поддерживаются и популярные форматы, и «неудобные» вроде `.mov`, `.mod`, `.moi`, `.mts`.
 
 **Скачать:** [последний релиз](https://github.com/bolichik-hue/VideoTools/releases/latest) · [страница на сайте](https://bolik.online/videotools.php)
 
-## Скриншоты
+### Возможности
 
-![Конвертация](screenshots/convert.png)
-
-![Объединение](screenshots/merge.png)
-
-![Выбор формата](screenshots/formats.png)
-
-## Возможности
-
-- **Конвертация видео:** MP4 (H.264, H.265, AV1), MKV, MOV (включая ProRes), WebM (VP9), AVI (Xvid), MPEG-2, MPEG-TS, FLV, GIF, анимированный WebP.
-- **Аудио:** MP3, OGG Vorbis, Opus, WAV, ALAC; извлечение аудио из видео и папок.
-- **Готовые профили:** Discord, VK, YouTube (1080p, 4K, 9:16), «Для мессенджеров» (720p).
-- **Гибкое кодирование:** целевой размер файла для H.265/VP9/AV1, аппаратное кодирование H.265/AV1, HDR 10-bit для HEVC.
-- **Субтитры:** вшить в видео или сохранить отдельной дорожкой.
-- **Объединение:** склейка нескольких видео в один MP4.
-- **Пробный фрагмент:** 10 секунд перед полной конвертацией.
+- **Конвертация:** копирование потоков без перекодирования или полное перекодирование с выбором кодека.
+- **10 форматов и кодеки:** MP4 (H.264, H.265, AV1), MKV, MOV (включая ProRes), WebM (VP9), AVI (Xvid), MPEG-2, MPEG-TS, FLV, GIF, анимированный WebP; аудио MP3, OGG Vorbis, Opus, WAV, ALAC.
+- **Целевой размер файла:** подбирает битрейт под нужный объём (для H.265, VP9, AV1).
+- **Пресеты и профили:** Discord, Telegram, VK, YouTube 1080p/4K, вертикальное 9:16, «Для мессенджеров» (720p), собственные наборы и история.
+- **Субтитры:** вшить в изображение или добавить дорожкой `mov_text` с указанием языка.
+- **Склейка:** объединение нескольких файлов в один MP4 с контролем порядка.
+- **HDR и MTS:** работа с HDR-контентом (10-bit HEVC) и дорожками MTS с камер.
+- **Аппаратное ускорение:** аппаратное кодирование H.265/AV1 и деинтерлейс.
+- **Пробный фрагмент:** 10 секунд из середины файла и оценка итогового размера.
+- **Паспорт файла:** отчёт ffprobe — контейнер, потоки, битрейты, кадры.
+- **Извлечение аудио:** из видео и целых папок.
 - **Обновления:** прямо из программы, с докачкой и проверкой SHA-256.
-- **Языки интерфейса и справки:** русский, English, Deutsch, Español, 中文.
-- **Дополнительно:** встроенная диагностика, форма обратной связи, мини-плеер.
+- **Интерфейс и справка на 5 языках:** русский, English, Deutsch, Español, 中文.
+- **Дополнительно:** диагностика, встроенная форма обратной связи, мини-плеер.
 
-## Системные требования
+### Системные требования
 
 - Windows 10/11 (64-бит).
 - Около 1 ГБ свободного места на диске.
 - Интернет нужен только для обновлений и обратной связи — конвертация полностью локальная.
 
-## Установка
+### Установка
 
 1. Скачайте `VideoTools-Setup-0.15.0.exe` со страницы [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
 2. Запустите установщик и выберите язык интерфейса.
 3. Готово — ярлык появится в меню «Пуск» (и на рабочем столе, если отметить).
+
+Установщик не подписан цифровой подписью, поэтому Windows SmartScreen может предупредить: нажмите **«Подробнее» → «Всё равно запустить»**.
 
 **Текущая версия:** 0.15.0
 **Размер установщика:** 290 093 736 байт
@@ -47,13 +65,13 @@
 Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
 ```
 
-## Обратная связь
+### Обратная связь
 
 - Встроенная форма «Сообщить о проблеме» в меню «Помощь» программы.
 - [GitHub Issues](https://github.com/bolichik-hue/VideoTools/issues) — сообщения об ошибках и предложения.
 - [bolik.online/videotools.php](https://bolik.online/videotools.php) — страница программы на сайте.
 
-## Лицензия
+### Лицензия
 
 Проприетарное программное обеспечение. Исходный код не публикуется. Условия использования — в файле [LICENSE](LICENSE).
 
@@ -61,10 +79,248 @@ Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
 
 ---
 
+<a id="en"></a>
 ## English
 
-**Video Tools** is a Windows desktop app for video conversion and merging. Everything runs locally — files never leave your computer.
+**Video Tools** is a Windows desktop app for converting and merging video. All processing happens locally — your files are never uploaded anywhere. It is built on ffmpeg, so it handles both popular formats and awkward ones such as `.mov`, `.mod`, `.moi` and `.mts`.
 
-Download the latest installer from [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest). Requires Windows 10/11 (64-bit), about 1 GB of free disk space. Interface and help are available in Russian, English, German, Spanish and Chinese.
+**Download:** [latest release](https://github.com/bolichik-hue/VideoTools/releases/latest) · [website page](https://bolik.online/videotools.php)
 
-The source code is not published; see [LICENSE](LICENSE) for terms.
+### Features
+
+- **Conversion:** stream copy without re-encoding, or a full re-encode with the codec of your choice.
+- **10 formats and codecs:** MP4 (H.264, H.265, AV1), MKV, MOV (including ProRes), WebM (VP9), AVI (Xvid), MPEG-2, MPEG-TS, FLV, GIF, animated WebP; audio MP3, OGG Vorbis, Opus, WAV, ALAC.
+- **Target file size:** picks the bitrate to hit the size you need (for H.265, VP9 and AV1).
+- **Presets and profiles:** Discord, Telegram, VK, YouTube 1080p/4K, vertical 9:16, "For messengers" (720p), custom presets and history.
+- **Subtitles:** burn them into the picture or add a `mov_text` track with a language tag.
+- **Merging:** join several files into one MP4, with control over the order.
+- **HDR and MTS:** works with HDR content (10-bit HEVC) and MTS tracks from cameras.
+- **Hardware acceleration:** hardware encoding for H.265/AV1, plus deinterlacing.
+- **Test clip:** 10 seconds from the middle and an estimate of the final size.
+- **File report:** ffprobe report — container, streams, bitrates, frames.
+- **Audio extraction:** from videos and whole folders.
+- **Updates:** built into the app, with resumable downloads and SHA-256 verification.
+- **Interface and help in 5 languages:** Russian, English, German, Spanish, Chinese.
+- **Extras:** diagnostics, in-app feedback form, mini-player.
+
+### System requirements
+
+- Windows 10/11 (64-bit).
+- About 1 GB of free disk space.
+- Internet is needed only for updates and feedback — conversion works fully offline.
+
+### Installation
+
+1. Download `VideoTools-Setup-0.15.0.exe` from [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
+2. Run the installer and choose the interface language.
+3. Done — a shortcut appears in the Start menu (and on the desktop if selected).
+
+The installer is not digitally signed, so Windows SmartScreen may warn you: click **More info → Run anyway**.
+
+**Current version:** 0.15.0
+**Installer size:** 290,093,736 bytes
+**SHA-256:** `24c3565d244c55154ab218d42908382db88a81962b0c910a198035030a2c200d`
+
+Verify the hash in PowerShell:
+
+```powershell
+Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
+```
+
+### Feedback
+
+- Built-in "Report a problem" form in the Help menu.
+- [GitHub Issues](https://github.com/bolichik-hue/VideoTools/issues) — bug reports and suggestions.
+- [bolik.online/videotools.php](https://bolik.online/videotools.php) — the app page on the website.
+
+### License
+
+Proprietary software. The source code is not published. See [LICENSE](LICENSE) for terms.
+
+© 2026 Болеслав Байков (Bolik.inc)
+
+---
+
+<a id="de"></a>
+## Deutsch
+
+**Video Tools** ist eine Windows-Desktop-App zum Konvertieren und Zusammenfügen von Videos. Die gesamte Verarbeitung erfolgt lokal — Dateien werden nirgendwohin hochgeladen. Im Kern steckt ffmpeg, daher werden sowohl gängige Formate als auch schwierige wie `.mov`, `.mod`, `.moi` und `.mts` unterstützt.
+
+**Herunterladen:** [neuestes Release](https://github.com/bolichik-hue/VideoTools/releases/latest) · [Seite auf der Website](https://bolik.online/videotools.php)
+
+### Funktionen
+
+- **Konvertierung:** Streams ohne Neukodierung kopieren oder vollständig neu kodieren — mit frei wählbarem Codec.
+- **10 Formate und Codecs:** MP4 (H.264, H.265, AV1), MKV, MOV (auch ProRes), WebM (VP9), AVI (Xvid), MPEG-2, MPEG-TS, FLV, GIF, animiertes WebP; Audio MP3, OGG Vorbis, Opus, WAV, ALAC.
+- **Zielgröße:** wählt die Bitrate passend zur gewünschten Dateigröße (für H.265, VP9 und AV1).
+- **Presets und Profile:** Discord, Telegram, VK, YouTube 1080p/4K, vertikal 9:16, „Für Messenger“ (720p), eigene Sätze und Verlauf.
+- **Untertitel:** in das Bild einbrennen oder als `mov_text`-Spur mit Sprachkennung hinzufügen.
+- **Zusammenfügen:** mehrere Dateien zu einem MP4 verbinden — mit Kontrolle über die Reihenfolge.
+- **HDR und MTS:** Arbeit mit HDR-Inhalten (10-Bit-HEVC) und MTS-Spuren von Kameras.
+- **Hardwarebeschleunigung:** Hardware-Kodierung für H.265/AV1 sowie Deinterlacing.
+- **Testclip:** 10 Sekunden aus der Mitte und eine Schätzung der Endgröße.
+- **Dateibericht:** ffprobe-Bericht — Container, Streams, Bitraten, Frames.
+- **Audioextraktion:** aus Videos und ganzen Ordnern.
+- **Updates:** direkt in der App, mit Fortsetzung und SHA-256-Prüfung.
+- **Oberfläche und Hilfe in 5 Sprachen:** Russisch, Englisch, Deutsch, Spanisch, Chinesisch.
+- **Extras:** Diagnose, Feedback-Formular in der App, Mini-Player.
+
+### Systemanforderungen
+
+- Windows 10/11 (64 Bit).
+- Etwa 1 GB freier Speicherplatz.
+- Internet wird nur für Updates und Feedback benötigt — die Konvertierung funktioniert vollständig offline.
+
+### Installation
+
+1. Laden Sie `VideoTools-Setup-0.15.0.exe` von [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest) herunter.
+2. Starten Sie den Installer und wählen Sie die Oberflächensprache.
+3. Fertig — die Verknüpfung erscheint im Startmenü (und auf dem Desktop, falls ausgewählt).
+
+Der Installer ist nicht digital signiert; Windows SmartScreen kann warnen: klicken Sie auf **„Weitere Informationen“ → „Trotzdem ausführen“**.
+
+**Aktuelle Version:** 0.15.0
+**Größe des Installers:** 290 093 736 Bytes
+**SHA-256:** `24c3565d244c55154ab218d42908382db88a81962b0c910a198035030a2c200d`
+
+Hash in PowerShell prüfen:
+
+```powershell
+Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
+```
+
+### Feedback
+
+- Eingebautes Formular „Problem melden“ im Menü „Hilfe“.
+- [GitHub Issues](https://github.com/bolichik-hue/VideoTools/issues) — Fehlerberichte und Vorschläge.
+- [bolik.online/videotools.php](https://bolik.online/videotools.php) — die Programmseite auf der Website.
+
+### Lizenz
+
+Proprietäre Software. Der Quellcode wird nicht veröffentlicht. Bedingungen siehe [LICENSE](LICENSE).
+
+© 2026 Болеслав Байков (Bolik.inc)
+
+---
+
+<a id="es"></a>
+## Español
+
+**Video Tools** es una aplicación de escritorio para Windows para convertir y unir vídeo. Todo el procesamiento es local: los archivos nunca se suben a ningún sitio. Por dentro usa ffmpeg, así que admite tanto formatos populares como otros incómodos como `.mov`, `.mod`, `.moi` y `.mts`.
+
+**Descargar:** [última versión](https://github.com/bolichik-hue/VideoTools/releases/latest) · [página en el sitio](https://bolik.online/videotools.php)
+
+### Funciones
+
+- **Conversión:** copia de pistas sin recodificar o recodificación completa con el códec que elijas.
+- **10 formatos y códecs:** MP4 (H.264, H.265, AV1), MKV, MOV (incluido ProRes), WebM (VP9), AVI (Xvid), MPEG-2, MPEG-TS, FLV, GIF, WebP animado; audio MP3, OGG Vorbis, Opus, WAV, ALAC.
+- **Tamaño objetivo:** calcula el bitrate para el tamaño de archivo que necesitas (para H.265, VP9 y AV1).
+- **Preajustes y perfiles:** Discord, Telegram, VK, YouTube 1080p/4K, vertical 9:16, «Para mensajería» (720p), preajustes propios e historial.
+- **Subtítulos:** incrustarlos en la imagen o añadirlos como pista `mov_text` con idioma.
+- **Unión:** combina varios archivos en un solo MP4 controlando el orden.
+- **HDR y MTS:** trabajo con contenido HDR (HEVC de 10 bits) y pistas MTS de cámaras.
+- **Aceleración por hardware:** codificación por hardware para H.265/AV1 y desentrelazado.
+- **Fragmento de prueba:** 10 segundos del centro y una estimación del tamaño final.
+- **Informe del archivo:** informe ffprobe — contenedor, pistas, bitrates, fotogramas.
+- **Extracción de audio:** de vídeos y carpetas completas.
+- **Actualizaciones:** desde la propia aplicación, con reanudación y verificación SHA-256.
+- **Interfaz y ayuda en 5 idiomas:** ruso, inglés, alemán, español y chino.
+- **Extras:** diagnóstico, formulario de comentarios integrado, reproductor mini.
+
+### Requisitos
+
+- Windows 10/11 (64 bits).
+- Unos 1 GB de espacio libre en disco.
+- Internet solo es necesario para actualizaciones y comentarios: la conversión funciona totalmente sin conexión.
+
+### Instalación
+
+1. Descarga `VideoTools-Setup-0.15.0.exe` desde [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
+2. Ejecuta el instalador y elige el idioma de la interfaz.
+3. Listo — el acceso directo aparece en el menú Inicio (y en el escritorio si lo marcas).
+
+El instalador no está firmado digitalmente, así que Windows SmartScreen puede avisar: pulsa **«Más información» → «Ejecutar de todos modos»**.
+
+**Versión actual:** 0.15.0
+**Tamaño del instalador:** 290 093 736 bytes
+**SHA-256:** `24c3565d244c55154ab218d42908382db88a81962b0c910a198035030a2c200d`
+
+Comprobar el hash en PowerShell:
+
+```powershell
+Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
+```
+
+### Comentarios
+
+- Formulario «Informar de un problema» en el menú «Ayuda».
+- [GitHub Issues](https://github.com/bolichik-hue/VideoTools/issues) — errores y sugerencias.
+- [bolik.online/videotools.php](https://bolik.online/videotools.php) — página del programa en el sitio.
+
+### Licencia
+
+Software propietario. El código fuente no se publica. Consulta [LICENSE](LICENSE) para las condiciones.
+
+© 2026 Болеслав Байков (Bolik.inc)
+
+---
+
+<a id="zh"></a>
+## 中文
+
+**Video Tools** 是一款 Windows 桌面应用，用于视频转换与合并。所有处理都在本地完成，文件不会上传到任何地方。程序内置 ffmpeg，既支持常见格式，也支持 `.mov`、`.mod`、`.moi`、`.mts` 等较特殊的格式。
+
+**下载：** [最新版本](https://github.com/bolichik-hue/VideoTools/releases/latest) · [网站页面](https://bolik.online/videotools.php)
+
+### 功能
+
+- **转换：** 可直接复制流而不重新编码，也可选择编码器完全重新编码。
+- **10 种格式与编码：** MP4（H.264、H.265、AV1）、MKV、MOV（含 ProRes）、WebM（VP9）、AVI（Xvid）、MPEG-2、MPEG-TS、FLV、GIF、动态 WebP；音频 MP3、OGG Vorbis、Opus、WAV、ALAC。
+- **目标大小：** 根据所需文件大小自动选择码率（支持 H.265、VP9、AV1）。
+- **预设与配置：** Discord、Telegram、VK、YouTube 1080p/4K、竖屏 9:16、「即时通讯软件」720p，以及自定义预设和历史记录。
+- **字幕：** 可烧录到画面中，或添加带语言标记的 `mov_text` 字幕轨。
+- **合并：** 将多个文件合并为一个 MP4，可调整顺序。
+- **HDR 与 MTS：** 支持 HDR 内容（10-bit HEVC）以及相机拍摄的 MTS 轨道。
+- **硬件加速：** 支持 H.265/AV1 硬件编码以及去隔行。
+- **试转片段：** 从中间截取 10 秒，并估算最终大小。
+- **文件报告：** ffprobe 报告——容器、轨道、码率、帧。
+- **音频提取：** 可从视频或整个文件夹中提取音频。
+- **更新：** 程序内置更新，支持断点续传和 SHA-256 校验。
+- **界面与帮助支持 5 种语言：** 俄语、英语、德语、西班牙语、中文。
+- **其他：** 诊断工具、内置反馈表单、迷你播放器。
+
+### 系统要求
+
+- Windows 10/11（64 位）。
+- 约 1 GB 可用磁盘空间。
+- 仅在更新和反馈时需要联网——转换完全离线运行。
+
+### 安装
+
+1. 从 [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest) 下载 `VideoTools-Setup-0.15.0.exe`。
+2. 运行安装程序并选择界面语言。
+3. 完成——开始菜单会创建快捷方式（勾选后也会在桌面创建）。
+
+安装程序没有数字签名，Windows SmartScreen 可能会提示：点击 **「更多信息」→「仍要运行」**。
+
+**当前版本：** 0.15.0
+**安装包大小：** 290 093 736 字节
+**SHA-256：** `24c3565d244c55154ab218d42908382db88a81962b0c910a198035030a2c200d`
+
+在 PowerShell 中校验：
+
+```powershell
+Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
+```
+
+### 反馈
+
+- 程序内「报告问题」表单（「帮助」菜单）。
+- [GitHub Issues](https://github.com/bolichik-hue/VideoTools/issues) —— 错误报告与建议。
+- [bolik.online/videotools.php](https://bolik.online/videotools.php) —— 网站上的程序页面。
+
+### 许可
+
+专有软件，源代码不公开。使用条款见 [LICENSE](LICENSE)。
+
+© 2026 Болеслав Байков (Bolik.inc)
