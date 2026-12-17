@@ -53,6 +53,13 @@
 2. Запустите установщик и выберите язык интерфейса.
 3. Готово — ярлык появится в меню «Пуск» (и на рабочем столе, если отметить).
 
+Установка через Scoop (без прав администратора):
+
+```powershell
+scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket
+scoop install bolik/videotools
+```
+
 Установщик не подписан цифровой подписью, поэтому Windows SmartScreen может предупредить: нажмите **«Подробнее» → «Всё равно запустить»**.
 
 **Текущая версия:** 0.15.0
@@ -114,6 +121,13 @@ Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
 1. Download `VideoTools-Setup-0.15.0.exe` from [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
 2. Run the installer and choose the interface language.
 3. Done — a shortcut appears in the Start menu (and on the desktop if selected).
+
+Install with Scoop (no administrator rights needed):
+
+```powershell
+scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket
+scoop install bolik/videotools
+```
 
 The installer is not digitally signed, so Windows SmartScreen may warn you: click **More info → Run anyway**.
 
@@ -177,6 +191,13 @@ Proprietary software. The source code is not published. See [LICENSE](LICENSE) f
 2. Starten Sie den Installer und wählen Sie die Oberflächensprache.
 3. Fertig — die Verknüpfung erscheint im Startmenü (und auf dem Desktop, falls ausgewählt).
 
+Installation mit Scoop (ohne Administratorrechte):
+
+```powershell
+scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket
+scoop install bolik/videotools
+```
+
 Der Installer ist nicht digital signiert; Windows SmartScreen kann warnen: klicken Sie auf **„Weitere Informationen“ → „Trotzdem ausführen“**.
 
 **Aktuelle Version:** 0.15.0
@@ -239,6 +260,13 @@ Proprietäre Software. Der Quellcode wird nicht veröffentlicht. Bedingungen sie
 2. Ejecuta el instalador y elige el idioma de la interfaz.
 3. Listo — el acceso directo aparece en el menú Inicio (y en el escritorio si lo marcas).
 
+Instalación con Scoop (sin permisos de administrador):
+
+```powershell
+scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket
+scoop install bolik/videotools
+```
+
 El instalador no está firmado digitalmente, así que Windows SmartScreen puede avisar: pulsa **«Más información» → «Ejecutar de todos modos»**.
 
 **Versión actual:** 0.15.0
@@ -300,6 +328,13 @@ Software propietario. El código fuente no se publica. Consulta [LICENSE](LICENS
 1. 从 [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest) 下载 `VideoTools-Setup-0.15.0.exe`。
 2. 运行安装程序并选择界面语言。
 3. 完成——开始菜单会创建快捷方式（勾选后也会在桌面创建）。
+
+使用 Scoop 安装（无需管理员权限）：
+
+```powershell
+scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket
+scoop install bolik/videotools
+```
 
 安装程序没有数字签名，Windows SmartScreen 可能会提示：点击 **「更多信息」→「仍要运行」**。
 
