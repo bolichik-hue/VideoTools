@@ -1,6 +1,6 @@
 # Video Tools — реестр площадок и оформления
 
-Обновлено: **21.12.2026**
+Обновлено: **22.12.2026**
 Рабочая папка: `publisher` · материалы и заготовки: `..\promo` · сайт: `..\bolik.online` · VK CLI: `..\vk.bolik.online`
 
 ## Общие данные продукта
@@ -33,16 +33,31 @@
 | GitHub — Scoop bucket | https://github.com/bolichik-hue/scoop-bucket | Готово, установка проверена 17.12.2026 | — |
 | GitHub — Chocolatey-исходники | https://github.com/bolichik-hue/chocolatey-videotools | Готово, 18.12.2026 | — |
 | winget | PR #509548: https://github.com/microsoft/winget-pkgs/pull/509548 | OPEN, CLA и валидация пройдены, на 21.12.2026 ждёт модератора; в каталоге пока нет | Проверить статус PR |
-| Chocolatey Community | https://community.chocolatey.org/packages/videotools/0.15.0 | Отправлен 18.12.2026, на 21.12.2026 — Pending Automated Review (модерация) | Проверить очередь https://ch0.co/moderation |
-| ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Пост и VK-статья опубликованы; описание, сайт и обложка обновлены live | Установить статус, аватар и ссылки в блоке сообщества через веб-интерфейс |
+| Chocolatey Community | https://community.chocolatey.org/packages/videotools/0.15.0 | Пакет `videotools 0.15.0` опубликован в публичной ленте (latest=true): `choco install videotools -y` | — |
+| ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Оформлено 21.12.2026: обложка и аватар Nano Banana с цветным логотипом, описание, 7 ссылок, кнопка «Открыть сайт», пост Video Tools закреплён | Проверить обложку на мобильном; статус полю недоступен для публичной страницы |
 | ВКонтакте — статья | https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla | Опубликована 18.12.2026 | — |
-| Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Статья опубликована: https://dzen.ru/a/ayUSdYc7thn0R0rz | Загрузить аватарку, проверить оформление канала |
-| Habr | Аккаунт `bolichik` (read-only, 1 уровень) · https://habr.com/ru/sandbox/321644/ | Переработанная техническая версия в Песочнице, «Ожидает модерации» (21.12.2026). Первая версия (321074) отклонена 19.12.2026 и удалена. Комментарии к статье закрыты, ник скрыт псевдонимом до приглашения в сообщество | Проверить модерацию; для 2-го уровня нужны 2 одобренных комментария, для полноправного участия — приглашение |
+| Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Оформлено 21.12.2026: аватар Nano Banana, описание, сайт и VK в «О канале»; статья опубликована: https://dzen.ru/a/ayUSdYc7thn0R0rz | Новые статьи с обложками; обложки/баннера канала в Дзене нет |
+| Habr | Аккаунт `bolichik` (read-only, 1 уровень) · https://habr.com/ru/sandbox/321644/ | Переработанная техническая версия в Песочнице, «Ожидает модерации» (21.12.2026). Первая версия (321074) отклонена 19.12.2026 и удалена. Аватар профиля загружен 21.12.2026 (96×96). Комментарии к статье закрыты, ник скрыт псевдонимом до приглашения | Проверить модерацию; для 2-го уровня нужны 2 одобренных комментария, для полноправного участия — приглашение |
 | AlternativeTo | https://alternativeto.net/ | Заявка не отправлена | Заполнить карточку по `..\promo\02-alternativeto.md` |
 | Softpedia | https://www.softpedia.com/ | Заявка не отправлена | Отправить по `..\promo\03-softpedia-majorgeeks.md` |
 | MajorGeeks | https://www.majorgeeks.com/ | Заявка не отправлена | Отправить по `..\promo\03-softpedia-majorgeeks.md` |
 | itch.io | Планируется `bolichik.itch.io/video-tools` | Страница не создана | Создать по `..\promo\04-itchio.md` |
 | Microsoft Store | https://partner.microsoft.com/ | Только план MSIX-упаковки | Подготовить пакет, иконки, политику, карточку по `..\promo\05-microsoft-store-plan.md` |
+
+## Графика площадок
+
+Фирменный стиль и генераторы: `platforms/BRAND.md`, `platforms/brandlib.py`, `platforms/make_platforms.py`, `platforms/make_content.py`.
+
+- **VK:** `platforms/vk/cover.jpg` (1590×400), `platforms/vk/avatar.png` (400×400).
+- **Дзен:** `platforms/dzen/avatar_nano.png` / `.jpg` (400×400, Nano Banana + цветной логотип), `platforms/dzen/avatar.png` (базовый), `platforms/dzen/cover.png` (1920×1080, запасной вариант — в редакторе канала загрузка обложки не найдена).
+- **YouTube:** `platforms/youtube/avatar.png` (800×800), `platforms/youtube/banner.png` (2560×1440, безопасная зона 1546×423).
+- **Rutube:** `platforms/rutube/avatar.png` (400×400), `platforms/rutube/banner.png` (1920×1080).
+- **Telegram:** `platforms/telegram/avatar.png` (512×512).
+- **Habr:** `platforms/habr/avatar.png` (400×400).
+- **GitHub:** `platforms/github/avatar.png` (460×460), `platforms/github/social-preview.png` (1280×640).
+- **itch.io:** `platforms/itchio/cover.png` (630×500).
+- **Шаблоны контента:** `platforms/templates/` — карточки программ, обложки статей, превью мультфильмов (16:9, 9:16, 1:1).
+- **Чек-лист загрузки графики:** в `platforms/BRAND.md`.
 
 ## Детали по площадкам
 
@@ -87,7 +102,7 @@
 - Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178
 - Создан через VK ID `bolichik@vk.com`
 - Статья: https://dzen.ru/a/ayUSdYc7thn0R0rz — «Как конвертировать видео с камеры или телефона в MP4 без рекламы и водяных знаков»
-- Аватарка не загружена
+- Оформление (21.12.2026): аватар Nano Banana; описание «Программы для Windows, статьи и мультфильмы от Bolik.online…»; сайт https://bolik.online и VK https://vk.com/bolik_online в «О канале»; подробности — `platforms/dzen/README.md`
 - Старый канал «Доброслов» на Яндекс ID `boleslav-baykov@yandex.ru` не затронут
 - Текст и UTM: `..\promo\08-dzen.md`
 
@@ -107,7 +122,7 @@
 - **Softpedia / MajorGeeks** — заявки не отправлены, тексты: `..\promo\03-softpedia-majorgeeks.md`
 - **itch.io** — страница не создана, план: `..\promo\04-itchio.md` (планируемый URL `bolichik.itch.io/video-tools`)
 - **Microsoft Store** — план MSIX-упаковки и чек-лист: `..\promo\05-microsoft-store-plan.md`
-- **Chocolatey** — пакет `videotools 0.15.0`, исходники в `..\promo\06-chocolatey` и https://github.com/bolichik-hue/chocolatey-videotools
+- **Chocolatey** — пакет `videotools 0.15.0` опубликован в Chocolatey Community (https://community.chocolatey.org/packages/videotools/0.15.0), установка: `choco install videotools -y`; исходники в `..\promo\06-chocolatey` и https://github.com/bolichik-hue/chocolatey-videotools
 
 ## Платформы только как пресеты
 
@@ -118,6 +133,14 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - **18.12.2026** — создан реестр; зафиксированы все площадки, ссылки и статусы из `..\promo`.
 - **18.12.2026** — позиционирование VK-сообщества расширено на все направления Bolik online (не только Video Tools): обновлены описание, статус, ссылки и обложка.
 - **18.12.2026** — в VK применены: новое описание (сайт, Дзен, Хабр, GitHub), сайт `https://bolik.online`, новая обложка. Вручную остаются статус, аватар и блок ссылок.
+- **21.12.2026** — Дзен: через Дзен-Студию (`dzen.ru/profile/editor/id/...?settings=/about`) обновлены описание канала, ссылка на сайт и VK в блоке «Соцсети»; аватар Nano Banana загружен через режим «Редактировать канал».
 - **19.12.2026** — первая статья на Habr (sandbox/321074) отклонена модерацией; уведомление в трекере, причина не указана.
 - **21.12.2026** — на Habr опубликована переработанная техническая версия статьи: https://habr.com/ru/sandbox/321644/ («Ожидает модерации»); комментарии закрыты до получения приглашения в сообщество.
 - **21.12.2026** — актуализированы статусы: установщик на GitHub скачан 20 раз; winget PR всё ещё OPEN; Chocolatey-пакет на модерации (Pending Automated Review).
+- **21.12.2026** — создан единый фирменный набор графики площадок: `platforms/brandlib.py`, `make_platforms.py`, `make_content.py`, ассеты Дзен / YouTube / Rutube / Telegram / Habr / GitHub / itch.io и шаблоны контента; описание — `platforms/BRAND.md`.
+- **21.12.2026** — VK: обновлена обложка сообщества (единый стиль, слоган «Программы, статьи и мультфильмы»); в описании исправлена ссылка на Хабр (удалённая статья 321074 → профиль автора); закрепление поста требует пользовательского токена или веб-интерфейса.
+- **21.12.2026** — VK: современная версия обложки и аватара на фоне от Nano Banana (графит + жёлтый граффити) с фирменным цветным логотипом: `platforms/vk/cover_nano.jpg`, `platforms/vk/avatar_nano.png`; обложка загружена в сообщество.
+- **21.12.2026** — VK: оформление внедрено на страницу — загружен аватар Nano Banana, добавлены 7 ссылок в блок «Ссылки», включена кнопка действия «Открыть сайт» → bolik.online, закреплён пост Video Tools (случайный пост от смены аватара удалён).
+- **21.12.2026** — Дзен: аватар Nano Banana (тот же, что в VK) загружен; описание, ссылка на сайт и VK добавлены через Дзен-Студию.
+- **21.12.2026** — Habr: аватар профиля `bolichik` загружен (96×96); GitHub — требуется вход в аккаунт в браузере сессии.
+- **22.12.2026** — Chocolatey-пакет `videotools 0.15.0` появился в публичной ленте Chocolatey Community (latest=true); в README на 5 языках добавлена команда `choco install videotools -y`; установщик на GitHub скачан 21 раз.

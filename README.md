@@ -60,6 +60,12 @@ scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket
 scoop install bolik/videotools
 ```
 
+Установка через Chocolatey (нужны права администратора):
+
+```powershell
+choco install videotools -y
+```
+
 Установщик не подписан цифровой подписью, поэтому Windows SmartScreen может предупредить: нажмите **«Подробнее» → «Всё равно запустить»**.
 
 **Текущая версия:** 0.15.0
@@ -127,6 +133,12 @@ Install with Scoop (no administrator rights needed):
 ```powershell
 scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket
 scoop install bolik/videotools
+```
+
+Install with Chocolatey (administrator rights required):
+
+```powershell
+choco install videotools -y
 ```
 
 The installer is not digitally signed, so Windows SmartScreen may warn you: click **More info → Run anyway**.
@@ -198,6 +210,12 @@ scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket
 scoop install bolik/videotools
 ```
 
+Installation mit Chocolatey (Administratorrechte erforderlich):
+
+```powershell
+choco install videotools -y
+```
+
 Der Installer ist nicht digital signiert; Windows SmartScreen kann warnen: klicken Sie auf **„Weitere Informationen“ → „Trotzdem ausführen“**.
 
 **Aktuelle Version:** 0.15.0
@@ -267,6 +285,12 @@ scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket
 scoop install bolik/videotools
 ```
 
+Instalación con Chocolatey (requiere permisos de administrador):
+
+```powershell
+choco install videotools -y
+```
+
 El instalador no está firmado digitalmente, así que Windows SmartScreen puede avisar: pulsa **«Más información» → «Ejecutar de todos modos»**.
 
 **Versión actual:** 0.15.0
@@ -334,6 +358,12 @@ Software propietario. El código fuente no se publica. Consulta [LICENSE](LICENS
 ```powershell
 scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket
 scoop install bolik/videotools
+```
+
+使用 Chocolatey 安装（需要管理员权限）：
+
+```powershell
+choco install videotools -y
 ```
 
 安装程序没有数字签名，Windows SmartScreen 可能会提示：点击 **「更多信息」→「仍要运行」**。
