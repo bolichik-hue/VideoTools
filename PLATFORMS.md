@@ -1,6 +1,6 @@
 # Video Tools — реестр площадок и оформления
 
-Обновлено: **23.12.2026**
+Обновлено: **24.12.2026**
 Рабочая папка: `publisher` · материалы и заготовки: `..\promo` · сайт: `..\bolik.online` · VK CLI: `..\vk.bolik.online`
 
 ## Общие данные продукта
@@ -8,35 +8,39 @@
 - **Бренд / каталог:** Болик онлайн (Bolik online) — каталог проверенных программ для Windows: видео, аудио, графика, разработка, AI, утилиты и драйверы
 - **Сайт бренда:** https://bolik.online
 - **Название флагманского продукта:** Video Tools
-- **Версия:** 0.15.0 (17.12.2026)
+- **Версия:** 0.16.0 (24.12.2026)
 - **Автор / издатель:** Болеслав Байков (Bolik.inc), © 2026
 - **Платформа:** Windows 10/11 (64-бит)
 - **Лицензия:** проприетарная / freeware, исходный код не публикуется
-- **Сайт:** https://bolik.online/videotools.php
+- **Сайт:** https://soft.bolik.online/index.php?slug=videotools
 - **GitHub:** https://github.com/bolichik-hue/VideoTools
 - **Скачать:** https://github.com/bolichik-hue/VideoTools/releases/latest
-- **Установщик:** `VideoTools-Setup-0.15.0.exe`, 290 093 736 байт
-- **SHA-256:** `24c3565d244c55154ab218d42908382db88a81962b0c910a198035030a2c200d`
-- **Скриншоты:** `screenshots/convert.png`, `screenshots/merge.png`, `screenshots/formats.png`
+- **Установщик:** `VideoTools-Setup-0.16.0.exe`, 300 598 418 байт
+- **SHA-256:** `fb31a0b0ea006da5533f184cad2e1e5e75ed37713dd833cef40d0e655250ea01`
+- **Скриншоты:** `screenshots/convert.png`, `screenshots/merge.png`, `screenshots/formats.png`, `screenshots/help_guide.png`, `screenshots/help_ffmpeg.png`, `screenshots/languages.png`, `screenshots/miniplayer.png`
 - **Raw-ссылки на скриншоты:**
   - https://raw.githubusercontent.com/bolichik-hue/VideoTools/main/screenshots/convert.png
   - https://raw.githubusercontent.com/bolichik-hue/VideoTools/main/screenshots/merge.png
   - https://raw.githubusercontent.com/bolichik-hue/VideoTools/main/screenshots/formats.png
+  - https://raw.githubusercontent.com/bolichik-hue/VideoTools/main/screenshots/help_guide.png
+  - https://raw.githubusercontent.com/bolichik-hue/VideoTools/main/screenshots/help_ffmpeg.png
+  - https://raw.githubusercontent.com/bolichik-hue/VideoTools/main/screenshots/languages.png
+  - https://raw.githubusercontent.com/bolichik-hue/VideoTools/main/screenshots/miniplayer.png
 
 ## Сводка по площадкам
 
 | Площадка | Аккаунт / ссылка | Статус | Следующий шаг |
 |---|---|---|---|
-| Сайт bolik.online | https://bolik.online/videotools.php | Работает | Проверить оформление страницы и будущую политику конфиденциальности |
-| GitHub — VideoTools | https://github.com/bolichik-hue/VideoTools | Готово: README, LICENSE, скриншоты, релиз v0.15.0 | Поддерживать при релизах |
-| GitHub — Releases | https://github.com/bolichik-hue/VideoTools/releases/latest | v0.15.0, установщик скачан 20 раз (21.12.2026) | — |
+| Сайт каталога (soft.bolik.online) | https://soft.bolik.online/index.php?slug=videotools | Работает | Проверить оформление страницы и будущую политику конфиденциальности |
+| GitHub — VideoTools | https://github.com/bolichik-hue/VideoTools | Готово: README, LICENSE, скриншоты, релиз v0.16.0 | Поддерживать при релизах |
+| GitHub — Releases | https://github.com/bolichik-hue/VideoTools/releases/latest | v0.16.0 опубликован 24.12.2026; установщик 300 598 418 байт; v0.15.0 — 21 скачивание (24.12.2026) | — |
 | GitHub — Scoop bucket | https://github.com/bolichik-hue/scoop-bucket | Готово, установка проверена 17.12.2026 | — |
 | GitHub — Chocolatey-исходники | https://github.com/bolichik-hue/chocolatey-videotools | Готово, 18.12.2026 | — |
 | winget | PR #509548: https://github.com/microsoft/winget-pkgs/pull/509548 | OPEN, CLA и валидация пройдены, на 21.12.2026 ждёт модератора; в каталоге пока нет | Проверить статус PR |
 | Chocolatey Community | https://community.chocolatey.org/packages/videotools/0.15.0 | Пакет `videotools 0.15.0` опубликован в публичной ленте (latest=true): `choco install videotools -y` | — |
 | ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Оформлено 21.12.2026: обложка и аватар Nano Banana с цветным логотипом, описание, 7 ссылок, кнопка «Открыть сайт», пост Video Tools закреплён | Проверить обложку на мобильном; статус полю недоступен для публичной страницы |
 | ВКонтакте — статья | https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla | Опубликована 18.12.2026 | — |
-| Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Оформлено 21.12.2026: аватар Nano Banana, описание, сайт и VK в «О канале»; статья опубликована: https://dzen.ru/a/ayUSdYc7thn0R0rz | Новые статьи с обложками; обложки/баннера канала в Дзене нет |
+| Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Оформлено 21.12.2026; статья заменена 24.12.2026 на живую версию и дополнена 24.12.2026: 7 скриншотов в тексте, разделы о справке, 5 языках и мини-плеере: https://dzen.ru/a/ayUSdYc7thn0R0rz | Новые статьи с обложками; обложки/баннера канала в Дзене нет |
 | Habr | Аккаунт `bolichik` (read-only, 1 уровень) · https://habr.com/ru/sandbox/322148/ | Прозаическая версия (322148) отклонена 24.12.2026 по п.4 Правил: текст сгенерирован нейросетью. Ранее: 321074 отклонена 19.12.2026; 321644 отклонена 23.12.2026 по п.3 (списки). На Habr — пауза: нужен собственный авторский текст, AI допустим только для КДПВ и как небольшая добавка к большой авторской статье | Не публиковать сгенерированный текст повторно (риск ограничения аккаунта); при желании — писать самому |
 | AlternativeTo | https://alternativeto.net/ | Заявка не отправлена | Заполнить карточку по `..\promo\02-alternativeto.md` |
 | Softpedia | https://www.softpedia.com/ | Заявка не отправлена | Отправить по `..\promo\03-softpedia-majorgeeks.md` |
@@ -64,7 +68,7 @@
 ### Сайт bolik.online
 
 - Основной сайт: https://bolik.online
-- Страница программы: https://bolik.online/videotools.php
+- Страница программы: https://soft.bolik.online/index.php?slug=videotools
 - Локальная копия сайта: `..\bolik.online` (основные файлы в `upload_fixed`)
 - Планируемая страница политики конфиденциальности: https://bolik.online/videotools-privacy.php
 - На странице есть онлайн-версия конвертера (ffmpeg.wasm)
@@ -73,8 +77,8 @@
 
 - Аккаунт: `bolichik-hue` (ID `370320820`, noreply: `370320820+bolichik-hue@users.noreply.github.com`)
 - Репозиторий: https://github.com/bolichik-hue/VideoTools
-- Релиз: https://github.com/bolichik-hue/VideoTools/releases/tag/v0.15.0
-- Прямая ссылка на установщик: https://github.com/bolichik-hue/VideoTools/releases/download/v0.15.0/VideoTools-Setup-0.15.0.exe
+- Релиз: https://github.com/bolichik-hue/VideoTools/releases/tag/v0.16.0
+- Прямая ссылка на установщик: https://github.com/bolichik-hue/VideoTools/releases/download/v0.16.0/VideoTools-Setup-0.16.0.exe
 - Issues: https://github.com/bolichik-hue/VideoTools/issues
 - Scoop bucket: https://github.com/bolichik-hue/scoop-bucket
   - `scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket`
@@ -89,7 +93,7 @@
 - VK-статья: https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla
 - VK ID автора: `bolichik@vk.com`
 - UTM-ссылки:
-  - https://bolik.online/videotools.php?utm_source=vk&utm_medium=social&utm_campaign=videotools
+  - https://soft.bolik.online/index.php?slug=videotools&utm_source=vk&utm_medium=social&utm_campaign=videotools
   - https://github.com/bolichik-hue/VideoTools/releases/latest?utm_source=vk&utm_medium=social&utm_campaign=videotools
 - Оформление сообщества: `platforms/vk/README.md`
 - Лонгрид для публикации: `platforms/vk/longread.md`
@@ -101,10 +105,10 @@
 
 - Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178
 - Создан через VK ID `bolichik@vk.com`
-- Статья: https://dzen.ru/a/ayUSdYc7thn0R0rz — «Как конвертировать видео с камеры или телефона в MP4 без рекламы и водяных знаков»
+- Статья: https://dzen.ru/a/ayUSdYc7thn0R0rz — «Video Tools: как я сделал конвертер и склейку видео для Windows на Python и ffmpeg» (заменена 24.12.2026 на живую версию; дополнена разделами о справочнике, 5 языках и мини-плеере, 7 скриншотов в тексте — convert, merge, formats, help_guide, help_ffmpeg, languages, miniplayer; обложка — convert.png)
 - Оформление (21.12.2026): аватар Nano Banana; описание «Программы для Windows, статьи и мультфильмы от Bolik.online…»; сайт https://bolik.online и VK https://vk.com/bolik_online в «О канале»; подробности — `platforms/dzen/README.md`
 - Старый канал «Доброслов» на Яндекс ID `boleslav-baykov@yandex.ru` не затронут
-- Текст и UTM: `..\promo\08-dzen.md`
+- Текст и UTM: `..\promo\10-dzen-article-prose.md` (актуальная живая версия), `..\promo\08-dzen.md` (первая версия, архив)
 
 ### Habr
 
@@ -148,3 +152,7 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - **23.12.2026** — Habr: вторая версия статьи (321644) отклонена по п.3 Правил (нельзя статью из одних списков); переписана прозой без списков и опубликована в Песочнице: https://habr.com/ru/sandbox/322148/ («Ожидает модерации»).
 - **23.12.2026** — сайт: создан счётчик Яндекс.Метрики № 115283958 и установлен на 18 страниц сайта (проверено на живых страницах); Store-сборка Video Tools: добавлен режим STORE_BUILD (данные в %LOCALAPPDATA%\VideoTools, автообновления отключены), коммит video_merger `2fc3cdc`.
 - **24.12.2026** — Habr: версия 322148 отклонена по п.4 Правил (нейросетевой текст). На Habr — пауза; сгенерированный текст повторно не публиковать, для Habr нужен авторский текст.
+- **24.12.2026** — Дзен: статья заменена на живую версию со скриншотами — заголовок «Video Tools: как я сделал конвертер и склейку видео для Windows на Python и ffmpeg», 3 скриншота в тексте (convert, merge, formats), обложка convert.png; https://dzen.ru/a/ayUSdYc7thn0R0rz
+- **24.12.2026** — Дзен: статья дополнена разделами о справочном аппарате (38 разделов руководства + 24 раздела справочника FFmpeg), пяти языках интерфейса и встроенном мини-плеере; добавлены 4 скриншота (help_guide, help_ffmpeg, languages, miniplayer), всего 7 в тексте.
+- **24.12.2026** — ссылка на программу изменена на https://soft.bolik.online/index.php?slug=videotools: обновлены README на 5 языках (запушен в GitHub), PLATFORMS.md, промо-материалы, шаблоны обложек, статьи и пост в VK, статья в Дзене.
+- **24.12.2026** — GitHub: опубликован релиз v0.16.0 (`VideoTools-Setup-0.16.0.exe`, 300 598 418 байт, SHA-256 `fb31a0b0…`), README обновлён на 0.16.0 и дополнен 4 скриншотами (help_guide, help_ffmpeg, languages, miniplayer), в настройках репозитория обновлён адрес сайта.
