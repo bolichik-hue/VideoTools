@@ -22,7 +22,7 @@
 
 **Video Tools** — настольная программа для Windows для конвертации и объединения видео. Вся обработка идёт локально: файлы никуда не загружаются. Внутри используется ffmpeg, поэтому поддерживаются и популярные форматы, и «неудобные» вроде `.mov`, `.mod`, `.moi`, `.mts`.
 
-**Скачать:** [последний релиз](https://github.com/bolichik-hue/VideoTools/releases/latest) · [страница на сайте](https://bolik.online/videotools.php)
+**Скачать:** [последний релиз](https://github.com/bolichik-hue/VideoTools/releases/latest) · [страница на сайте](https://soft.bolik.online/index.php?slug=videotools)
 
 ### Возможности
 
@@ -82,7 +82,7 @@ Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
 
 - Встроенная форма «Сообщить о проблеме» в меню «Помощь» программы.
 - [GitHub Issues](https://github.com/bolichik-hue/VideoTools/issues) — сообщения об ошибках и предложения.
-- [bolik.online/videotools.php](https://bolik.online/videotools.php) — страница программы на сайте.
+- [soft.bolik.online/index.php?slug=videotools](https://soft.bolik.online/index.php?slug=videotools) — страница программы на сайте.
 
 ### Лицензия
 
@@ -97,7 +97,7 @@ Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
 
 **Video Tools** is a Windows desktop app for converting and merging video. All processing happens locally — your files are never uploaded anywhere. It is built on ffmpeg, so it handles both popular formats and awkward ones such as `.mov`, `.mod`, `.moi` and `.mts`.
 
-**Download:** [latest release](https://github.com/bolichik-hue/VideoTools/releases/latest) · [website page](https://bolik.online/videotools.php)
+**Download:** [latest release](https://github.com/bolichik-hue/VideoTools/releases/latest) · [website page](https://soft.bolik.online/index.php?slug=videotools)
 
 ### Features
 
@@ -157,7 +157,7 @@ Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
 
 - Built-in "Report a problem" form in the Help menu.
 - [GitHub Issues](https://github.com/bolichik-hue/VideoTools/issues) — bug reports and suggestions.
-- [bolik.online/videotools.php](https://bolik.online/videotools.php) — the app page on the website.
+- [soft.bolik.online/index.php?slug=videotools](https://soft.bolik.online/index.php?slug=videotools) — the app page on the website.
 
 ### License
 
@@ -172,7 +172,7 @@ Proprietary software. The source code is not published. See [LICENSE](LICENSE) f
 
 **Video Tools** ist eine Windows-Desktop-App zum Konvertieren und Zusammenfügen von Videos. Die gesamte Verarbeitung erfolgt lokal — Dateien werden nirgendwohin hochgeladen. Im Kern steckt ffmpeg, daher werden sowohl gängige Formate als auch schwierige wie `.mov`, `.mod`, `.moi` und `.mts` unterstützt.
 
-**Herunterladen:** [neuestes Release](https://github.com/bolichik-hue/VideoTools/releases/latest) · [Seite auf der Website](https://bolik.online/videotools.php)
+**Herunterladen:** [neuestes Release](https://github.com/bolichik-hue/VideoTools/releases/latest) · [Seite auf der Website](https://soft.bolik.online/index.php?slug=videotools)
 
 ### Funktionen
 
@@ -232,7 +232,7 @@ Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
 
 - Eingebautes Formular „Problem melden“ im Menü „Hilfe“.
 - [GitHub Issues](https://github.com/bolichik-hue/VideoTools/issues) — Fehlerberichte und Vorschläge.
-- [bolik.online/videotools.php](https://bolik.online/videotools.php) — die Programmseite auf der Website.
+- [soft.bolik.online/index.php?slug=videotools](https://soft.bolik.online/index.php?slug=videotools) — die Programmseite auf der Website.
 
 ### Lizenz
 
@@ -247,7 +247,7 @@ Proprietäre Software. Der Quellcode wird nicht veröffentlicht. Bedingungen sie
 
 **Video Tools** es una aplicación de escritorio para Windows para convertir y unir vídeo. Todo el procesamiento es local: los archivos nunca se suben a ningún sitio. Por dentro usa ffmpeg, así que admite tanto formatos populares como otros incómodos como `.mov`, `.mod`, `.moi` y `.mts`.
 
-**Descargar:** [última versión](https://github.com/bolichik-hue/VideoTools/releases/latest) · [página en el sitio](https://bolik.online/videotools.php)
+**Descargar:** [última versión](https://github.com/bolichik-hue/VideoTools/releases/latest) · [página en el sitio](https://soft.bolik.online/index.php?slug=videotools)
 
 ### Funciones
 
@@ -307,7 +307,7 @@ Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
 
 - Formulario «Informar de un problema» en el menú «Ayuda».
 - [GitHub Issues](https://github.com/bolichik-hue/VideoTools/issues) — errores y sugerencias.
-- [bolik.online/videotools.php](https://bolik.online/videotools.php) — página del programa en el sitio.
+- [soft.bolik.online/index.php?slug=videotools](https://soft.bolik.online/index.php?slug=videotools) — página del programa en el sitio.
 
 ### Licencia
 
@@ -322,7 +322,7 @@ Software propietario. El código fuente no se publica. Consulta [LICENSE](LICENS
 
 **Video Tools** 是一款 Windows 桌面应用，用于视频转换与合并。所有处理都在本地完成，文件不会上传到任何地方。程序内置 ffmpeg，既支持常见格式，也支持 `.mov`、`.mod`、`.moi`、`.mts` 等较特殊的格式。
 
-**下载：** [最新版本](https://github.com/bolichik-hue/VideoTools/releases/latest) · [网站页面](https://bolik.online/videotools.php)
+**下载：** [最新版本](https://github.com/bolichik-hue/VideoTools/releases/latest) · [网站页面](https://soft.bolik.online/index.php?slug=videotools)
 
 ### 功能
 
@@ -382,7 +382,7 @@ Get-FileHash .\VideoTools-Setup-0.15.0.exe -Algorithm SHA256
 
 - 程序内「报告问题」表单（「帮助」菜单）。
 - [GitHub Issues](https://github.com/bolichik-hue/VideoTools/issues) —— 错误报告与建议。
-- [bolik.online/videotools.php](https://bolik.online/videotools.php) —— 网站上的程序页面。
+- [soft.bolik.online/index.php?slug=videotools](https://soft.bolik.online/index.php?slug=videotools) —— 网站上的程序页面。
 
 ### 许可
 
