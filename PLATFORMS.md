@@ -42,7 +42,7 @@
 | ВКонтакте — статья | https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla | Опубликована 18.12.2026 | — |
 | Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Оформлено 21.12.2026; статья заменена 24.12.2026 на живую версию и дополнена 24.12.2026: 7 скриншотов в тексте, разделы о справке, 5 языках и мини-плеере: https://dzen.ru/a/ayUSdYc7thn0R0rz | Новые статьи с обложками; обложки/баннера канала в Дзене нет |
 | Habr | Аккаунт `bolichik` (read-only, 1 уровень) · https://habr.com/ru/sandbox/322148/ | Прозаическая версия (322148) отклонена 24.12.2026 по п.4 Правил: текст сгенерирован нейросетью. Ранее: 321074 отклонена 19.12.2026; 321644 отклонена 23.12.2026 по п.3 (списки). На Habr — пауза: нужен собственный авторский текст, AI допустим только для КДПВ и как небольшая добавка к большой авторской статье | Не публиковать сгенерированный текст повторно (риск ограничения аккаунта); при желании — писать самому |
-| AlternativeTo | https://alternativeto.net/ | Заявка не отправлена | Заполнить карточку по `..\promo\02-alternativeto.md` |
+| AlternativeTo | https://alternativeto.net/ | Заявка не отправлена: для «Add app» нужен вход в аккаунт AlternativeTo, в браузере сессии не залогинен | Войти в аккаунт и заполнить карточку по `..\promo\02-alternativeto.md` (текст готов под 0.16.1) |
 | Softpedia | https://www.softpedia.com/ | Заявка не отправлена | Отправить по `..\promo\03-softpedia-majorgeeks.md` |
 | MajorGeeks | https://www.majorgeeks.com/ | Заявка не отправлена | Отправить по `..\promo\03-softpedia-majorgeeks.md` |
 | itch.io | Планируется `bolichik.itch.io/video-tools` | Страница не создана | Создать по `..\promo\04-itchio.md` |
@@ -125,7 +125,7 @@
 
 ### Каталоги и магазины
 
-- **AlternativeTo** — карточка не отправлена, текст: `..\promo\02-alternativeto.md`
+- **AlternativeTo** — карточка не отправлена: нужен вход в аккаунт AlternativeTo; текст под 0.16.1: `..\promo\02-alternativeto.md`
 - **Softpedia / MajorGeeks** — заявки не отправлены, тексты: `..\promo\03-softpedia-majorgeeks.md`
 - **itch.io** — страница не создана, план: `..\promo\04-itchio.md` (планируемый URL `bolichik.itch.io/video-tools`)
 - **Microsoft Store** — план MSIX-упаковки и чек-лист: `..\promo\05-microsoft-store-plan.md`
@@ -161,3 +161,4 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - **25.12.2026** — вышел 0.16.1: сайт и `version.json` на хостинге отдают 0.16.1; опубликован GitHub-релиз v0.16.1 с `VideoTools-Setup-0.16.1.exe` (300 604 221 байт, SHA-256 `461c9448…`), README обновлён на 0.16.1; Scoop bucket и Chocolatey-исходники обновлены до 0.16.1; winget PR #509548 переведён на 0.16.1 (`winget validate` успешно); Chocolatey Community: `videotools 0.16.1` отправлен, на модерации.
 - **25.12.2026** — анонс 0.16.1: пост в VK https://vk.com/wall-191694388_5 и статья в Дзене https://dzen.ru/a/ay5Ta0TFqEiIkW00; материалы и релиз закоммичены в promo, video_merger и publisher.
 - **25.12.2026** — пункт 9: новый пост VK про 0.16.1 закреплён в сообществе (старый пост 0.15.0 больше не закреплён).
+- **25.12.2026** — пункт 4 (AlternativeTo): сайт требует вход в аккаунт для «Add app»; в браузере сессии не залогинен. Текст карточки обновлён под 0.16.1 (размер ~300 МБ, 7 скриншотов).
