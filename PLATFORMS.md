@@ -37,7 +37,7 @@
 | GitHub — Scoop bucket | https://github.com/bolichik-hue/scoop-bucket | Обновлён до 0.16.1 (25.12.2026), установка проверена 17.12.2026 | — |
 | GitHub — Chocolatey-исходники | https://github.com/bolichik-hue/chocolatey-videotools | Обновлён до 0.16.1 (25.12.2026) | — |
 | winget | PR #509548: https://github.com/microsoft/winget-pkgs/pull/509548 | OPEN; PR обновлён до 0.16.1 (25.12.2026, `winget validate` OK), ждёт модератора | Проверить статус PR |
-| Chocolatey Community | https://community.chocolatey.org/packages/videotools/0.15.0 | Пакет `videotools 0.15.0` опубликован в публичной ленте (latest=true): `choco install videotools -y` | — |
+| Chocolatey Community | https://community.chocolatey.org/packages/videotools/0.16.1 | Пакет `videotools 0.16.1` отправлен 25.12.2026, проходит автопроверку/модерацию; ранее опубликован `0.15.0` | Проверить статус модерации |
 | ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Оформлено 21.12.2026: обложка и аватар Nano Banana с цветным логотипом, описание, 7 ссылок, кнопка «Открыть сайт», пост Video Tools закреплён | Проверить обложку на мобильном; статус полю недоступен для публичной страницы |
 | ВКонтакте — статья | https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla | Опубликована 18.12.2026 | — |
 | Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Оформлено 21.12.2026; статья заменена 24.12.2026 на живую версию и дополнена 24.12.2026: 7 скриншотов в тексте, разделы о справке, 5 языках и мини-плеере: https://dzen.ru/a/ayUSdYc7thn0R0rz | Новые статьи с обложками; обложки/баннера канала в Дзене нет |
@@ -127,7 +127,7 @@
 - **Softpedia / MajorGeeks** — заявки не отправлены, тексты: `..\promo\03-softpedia-majorgeeks.md`
 - **itch.io** — страница не создана, план: `..\promo\04-itchio.md` (планируемый URL `bolichik.itch.io/video-tools`)
 - **Microsoft Store** — план MSIX-упаковки и чек-лист: `..\promo\05-microsoft-store-plan.md`
-- **Chocolatey** — пакет `videotools 0.15.0` опубликован в Chocolatey Community (https://community.chocolatey.org/packages/videotools/0.15.0), установка: `choco install videotools -y`; исходники в `..\promo\06-chocolatey` и https://github.com/bolichik-hue/chocolatey-videotools
+- **Chocolatey** — пакет `videotools 0.16.1` отправлен 25.12.2026 в Chocolatey Community (https://community.chocolatey.org/packages/videotools/0.16.1), проходит автопроверку/модерацию; ранее опубликованный `0.15.0` остаётся доступен. Исходники в `..\promo\06-chocolatey` и https://github.com/bolichik-hue/chocolatey-videotools
 
 ## Платформы только как пресеты
 
@@ -156,4 +156,4 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - **24.12.2026** — Дзен: статья дополнена разделами о справочном аппарате (38 разделов руководства + 24 раздела справочника FFmpeg), пяти языках интерфейса и встроенном мини-плеере; добавлены 4 скриншота (help_guide, help_ffmpeg, languages, miniplayer), всего 7 в тексте.
 - **24.12.2026** — ссылка на программу изменена на https://soft.bolik.online/index.php?slug=videotools: обновлены README на 5 языках (запушен в GitHub), PLATFORMS.md, промо-материалы, шаблоны обложек, статьи и пост в VK, статья в Дзене.
 - **24.12.2026** — GitHub: опубликован релиз v0.16.0 (`VideoTools-Setup-0.16.0.exe`, 300 598 418 байт, SHA-256 `fb31a0b0…`), README обновлён на 0.16.0 и дополнен 4 скриншотами (help_guide, help_ffmpeg, languages, miniplayer), в настройках репозитория обновлён адрес сайта.
-- **25.12.2026** — вышел 0.16.1: сайт и `version.json` на хостинге отдают 0.16.1; опубликован GitHub-релиз v0.16.1 с `VideoTools-Setup-0.16.1.exe` (300 604 221 байт, SHA-256 `461c9448…`), README обновлён на 0.16.1; Scoop bucket и Chocolatey-исходники обновлены до 0.16.1; winget PR #509548 переведён на 0.16.1 (`winget validate` успешно); Chocolatey Community пока на 0.15.0 — нужен `choco push` с API-ключом.
+- **25.12.2026** — вышел 0.16.1: сайт и `version.json` на хостинге отдают 0.16.1; опубликован GitHub-релиз v0.16.1 с `VideoTools-Setup-0.16.1.exe` (300 604 221 байт, SHA-256 `461c9448…`), README обновлён на 0.16.1; Scoop bucket и Chocolatey-исходники обновлены до 0.16.1; winget PR #509548 переведён на 0.16.1 (`winget validate` успешно); Chocolatey Community: `videotools 0.16.1` отправлен, на модерации.
