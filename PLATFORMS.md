@@ -90,7 +90,7 @@
 
 - Сообщество: «Bolik online» — https://vk.com/bolik_online, id `-191694388`
 - Пост «Вышла Video Tools 0.15.0»: https://vk.com/wall-191694388_2 (18.12.2026, 3 скриншота, UTM)
-- Пост «Video Tools 0.16.1 уже доступна»: https://vk.com/wall-191694388_5 (25.12.2026, анонс 0.16.1, UTM)
+- Пост «Video Tools 0.16.1 уже доступна»: https://vk.com/wall-191694388_5 (25.12.2026, анонс 0.16.1, UTM), **закреплён** (старый пост 0.15.0 откреплён автоматически)
 - VK-статья: https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla
 - VK ID автора: `bolichik@vk.com`
 - UTM-ссылки:
@@ -160,3 +160,4 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - **24.12.2026** — GitHub: опубликован релиз v0.16.0 (`VideoTools-Setup-0.16.0.exe`, 300 598 418 байт, SHA-256 `fb31a0b0…`), README обновлён на 0.16.0 и дополнен 4 скриншотами (help_guide, help_ffmpeg, languages, miniplayer), в настройках репозитория обновлён адрес сайта.
 - **25.12.2026** — вышел 0.16.1: сайт и `version.json` на хостинге отдают 0.16.1; опубликован GitHub-релиз v0.16.1 с `VideoTools-Setup-0.16.1.exe` (300 604 221 байт, SHA-256 `461c9448…`), README обновлён на 0.16.1; Scoop bucket и Chocolatey-исходники обновлены до 0.16.1; winget PR #509548 переведён на 0.16.1 (`winget validate` успешно); Chocolatey Community: `videotools 0.16.1` отправлен, на модерации.
 - **25.12.2026** — анонс 0.16.1: пост в VK https://vk.com/wall-191694388_5 и статья в Дзене https://dzen.ru/a/ay5Ta0TFqEiIkW00; материалы и релиз закоммичены в promo, video_merger и publisher.
+- **25.12.2026** — пункт 9: новый пост VK про 0.16.1 закреплён в сообществе (старый пост 0.15.0 больше не закреплён).
