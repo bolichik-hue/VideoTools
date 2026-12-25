@@ -46,7 +46,7 @@
 | Softpedia | https://www.softpedia.com/ | Заявка отправлена 25.12.2026 через форму `user/submit.html`: сайт ответил «Submission successful!», продукт в очереди (до 30 дней) | Проверить статус/почту; при необходимости — priority-очередь |
 | MajorGeeks | https://www.majorgeeks.com/ | Заявка не отправлена: на сайте не найдено публичной формы «Submit Software» (только поиск и подписка) — нужен прямой контакт с редакцией | Связаться с редакцией вручную; текст готов в `..\promo\03-softpedia-majorgeeks.md` (0.16.1) |
 | itch.io | Планируется `bolichik.itch.io/video-tools` | Вход выполнен через Yandex Browser (bolichik-hue), черновик `itch.io/game/edit/5750771` заполнен, обложка загружена; загрузка установщика падает с `net::ERR_CONNECTION_CLOSED` / Server error (0), затем сайт тоже отдаёт ERR_CONNECTION_CLOSED — публикация не завершена | Повторить загрузку файла при стабильном соединении с itch.io; текст в `..\promo\04-itchio.md` (0.16.1) |
-| Microsoft Store | https://partner.microsoft.com/ | Не опубликовано: нужен вход в аккаунт Microsoft Partner Center и сборка MSIX (MakeAppx/SDK в PATH не найдены); в сессии Partner Center не залогинен | Подготовить MSIX и карточку по `..\promo\05-microsoft-store-plan.md` (обновлён под 0.16.1), затем загрузить в Partner Center вручную |
+| Microsoft Store | https://partner.microsoft.com/ | Вход выполнен через Yandex Browser, но в Partner Center только workspace «My access» — нет workspace «Apps and games», аккаунт не зарегистрирован как разработчик Store. `makeappx.exe`/`signtool.exe` найдены в Windows Kits, `dist\VideoTools` и CLI готовы | Оформить/подключить developer-аккаунт Microsoft Partner Center (Individuals/Company), затем собрать MSIX и загрузить в Partner Center |
 
 ## Графика площадок
 
@@ -170,3 +170,4 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - **25.12.2026** — itch.io: через Yandex Browser вход выполнен, черновик `Video Tools` (id 5750771) заполнен и обложка загружена; загрузка установщика падает с `net::ERR_CONNECTION_CLOSED` / Server error (0), сайт также отдаёт ERR_CONNECTION_CLOSED. Публикация не завершена.
 - **25.12.2026** — AlternativeTo: e-mail подтверждён, username `bolichik`; заявка «Video Tools by Bolik» отправлена (имя «Video Tools» уже занято), статус Normal queue, ждёт модерации.
 - **25.12.2026** — Softpedia: заявка Video Tools 0.16.1 отправлена через `user/submit.html`, сайт ответил «Submission successful!» (очередь до 30 дней).
+- **25.12.2026** — Microsoft Store: вход в Partner Center выполнен через Yandex Browser, но у аккаунта нет workspace «Apps and games» (только «My access») — требуется регистрация/подключение developer-аккаунта. `makeappx.exe` и `signtool.exe` найдены в Windows Kits; MSIX ещё не собран.
