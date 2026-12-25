@@ -1,6 +1,6 @@
 # Video Tools — реестр площадок и оформления
 
-Обновлено: **24.12.2026**
+Обновлено: **25.12.2026**
 Рабочая папка: `publisher` · материалы и заготовки: `..\promo` · сайт: `..\bolik.online` · VK CLI: `..\vk.bolik.online`
 
 ## Общие данные продукта
@@ -8,15 +8,15 @@
 - **Бренд / каталог:** Болик онлайн (Bolik online) — каталог проверенных программ для Windows: видео, аудио, графика, разработка, AI, утилиты и драйверы
 - **Сайт бренда:** https://bolik.online
 - **Название флагманского продукта:** Video Tools
-- **Версия:** 0.16.0 (24.12.2026)
+- **Версия:** 0.16.1 (25.12.2026)
 - **Автор / издатель:** Болеслав Байков (Bolik.inc), © 2026
 - **Платформа:** Windows 10/11 (64-бит)
 - **Лицензия:** проприетарная / freeware, исходный код не публикуется
 - **Сайт:** https://soft.bolik.online/index.php?slug=videotools
 - **GitHub:** https://github.com/bolichik-hue/VideoTools
 - **Скачать:** https://github.com/bolichik-hue/VideoTools/releases/latest
-- **Установщик:** `VideoTools-Setup-0.16.0.exe`, 300 598 418 байт
-- **SHA-256:** `fb31a0b0ea006da5533f184cad2e1e5e75ed37713dd833cef40d0e655250ea01`
+- **Установщик:** `VideoTools-Setup-0.16.1.exe`, 300 604 221 байт
+- **SHA-256:** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
 - **Скриншоты:** `screenshots/convert.png`, `screenshots/merge.png`, `screenshots/formats.png`, `screenshots/help_guide.png`, `screenshots/help_ffmpeg.png`, `screenshots/languages.png`, `screenshots/miniplayer.png`
 - **Raw-ссылки на скриншоты:**
   - https://raw.githubusercontent.com/bolichik-hue/VideoTools/main/screenshots/convert.png
@@ -32,11 +32,11 @@
 | Площадка | Аккаунт / ссылка | Статус | Следующий шаг |
 |---|---|---|---|
 | Сайт каталога (soft.bolik.online) | https://soft.bolik.online/index.php?slug=videotools | Работает | Проверить оформление страницы и будущую политику конфиденциальности |
-| GitHub — VideoTools | https://github.com/bolichik-hue/VideoTools | Готово: README, LICENSE, скриншоты, релиз v0.16.0 | Поддерживать при релизах |
-| GitHub — Releases | https://github.com/bolichik-hue/VideoTools/releases/latest | v0.16.0 опубликован 24.12.2026; установщик 300 598 418 байт; v0.15.0 — 21 скачивание (24.12.2026) | — |
-| GitHub — Scoop bucket | https://github.com/bolichik-hue/scoop-bucket | Готово, установка проверена 17.12.2026 | — |
-| GitHub — Chocolatey-исходники | https://github.com/bolichik-hue/chocolatey-videotools | Готово, 18.12.2026 | — |
-| winget | PR #509548: https://github.com/microsoft/winget-pkgs/pull/509548 | OPEN, CLA и валидация пройдены, на 21.12.2026 ждёт модератора; в каталоге пока нет | Проверить статус PR |
+| GitHub — VideoTools | https://github.com/bolichik-hue/VideoTools | Готово: README, LICENSE, скриншоты, релиз v0.16.1 | Поддерживать при релизах |
+| GitHub — Releases | https://github.com/bolichik-hue/VideoTools/releases/latest | v0.16.1 опубликован 25.12.2026; установщик 300 604 221 байт; v0.16.0 — 1 скачивание, v0.15.0 — 21 скачивание | — |
+| GitHub — Scoop bucket | https://github.com/bolichik-hue/scoop-bucket | Обновлён до 0.16.1 (25.12.2026), установка проверена 17.12.2026 | — |
+| GitHub — Chocolatey-исходники | https://github.com/bolichik-hue/chocolatey-videotools | Обновлён до 0.16.1 (25.12.2026) | — |
+| winget | PR #509548: https://github.com/microsoft/winget-pkgs/pull/509548 | OPEN; PR обновлён до 0.16.1 (25.12.2026, `winget validate` OK), ждёт модератора | Проверить статус PR |
 | Chocolatey Community | https://community.chocolatey.org/packages/videotools/0.15.0 | Пакет `videotools 0.15.0` опубликован в публичной ленте (latest=true): `choco install videotools -y` | — |
 | ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Оформлено 21.12.2026: обложка и аватар Nano Banana с цветным логотипом, описание, 7 ссылок, кнопка «Открыть сайт», пост Video Tools закреплён | Проверить обложку на мобильном; статус полю недоступен для публичной страницы |
 | ВКонтакте — статья | https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla | Опубликована 18.12.2026 | — |
@@ -77,8 +77,8 @@
 
 - Аккаунт: `bolichik-hue` (ID `370320820`, noreply: `370320820+bolichik-hue@users.noreply.github.com`)
 - Репозиторий: https://github.com/bolichik-hue/VideoTools
-- Релиз: https://github.com/bolichik-hue/VideoTools/releases/tag/v0.16.0
-- Прямая ссылка на установщик: https://github.com/bolichik-hue/VideoTools/releases/download/v0.16.0/VideoTools-Setup-0.16.0.exe
+- Релиз: https://github.com/bolichik-hue/VideoTools/releases/tag/v0.16.1
+- Прямая ссылка на установщик: https://github.com/bolichik-hue/VideoTools/releases/download/v0.16.1/VideoTools-Setup-0.16.1.exe
 - Issues: https://github.com/bolichik-hue/VideoTools/issues
 - Scoop bucket: https://github.com/bolichik-hue/scoop-bucket
   - `scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket`
@@ -156,3 +156,4 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - **24.12.2026** — Дзен: статья дополнена разделами о справочном аппарате (38 разделов руководства + 24 раздела справочника FFmpeg), пяти языках интерфейса и встроенном мини-плеере; добавлены 4 скриншота (help_guide, help_ffmpeg, languages, miniplayer), всего 7 в тексте.
 - **24.12.2026** — ссылка на программу изменена на https://soft.bolik.online/index.php?slug=videotools: обновлены README на 5 языках (запушен в GitHub), PLATFORMS.md, промо-материалы, шаблоны обложек, статьи и пост в VK, статья в Дзене.
 - **24.12.2026** — GitHub: опубликован релиз v0.16.0 (`VideoTools-Setup-0.16.0.exe`, 300 598 418 байт, SHA-256 `fb31a0b0…`), README обновлён на 0.16.0 и дополнен 4 скриншотами (help_guide, help_ffmpeg, languages, miniplayer), в настройках репозитория обновлён адрес сайта.
+- **25.12.2026** — вышел 0.16.1: сайт и `version.json` на хостинге отдают 0.16.1; опубликован GitHub-релиз v0.16.1 с `VideoTools-Setup-0.16.1.exe` (300 604 221 байт, SHA-256 `461c9448…`), README обновлён на 0.16.1; Scoop bucket и Chocolatey-исходники обновлены до 0.16.1; winget PR #509548 переведён на 0.16.1 (`winget validate` успешно); Chocolatey Community пока на 0.15.0 — нужен `choco push` с API-ключом.
