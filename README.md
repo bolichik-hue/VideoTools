@@ -61,7 +61,7 @@
 
 ### Установка
 
-1. Скачайте `VideoTools-Setup-0.16.0.exe` со страницы [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
+1. Скачайте `VideoTools-Setup-0.16.1.exe` со страницы [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
 2. Запустите установщик и выберите язык интерфейса.
 3. Готово — ярлык появится в меню «Пуск» (и на рабочем столе, если отметить).
 
@@ -80,14 +80,14 @@ choco install videotools -y
 
 Установщик не подписан цифровой подписью, поэтому Windows SmartScreen может предупредить: нажмите **«Подробнее» → «Всё равно запустить»**.
 
-**Текущая версия:** 0.16.0
-**Размер установщика:** 300 598 418 байт
-**SHA-256:** `fb31a0b0ea006da5533f184cad2e1e5e75ed37713dd833cef40d0e655250ea01`
+**Текущая версия:** 0.16.1
+**Размер установщика:** 300 604 221 байт
+**SHA-256:** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
 
 Проверить хеш в PowerShell:
 
 ```powershell
-Get-FileHash .\VideoTools-Setup-0.16.0.exe -Algorithm SHA256
+Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
 ```
 
 ### Обратная связь
@@ -136,7 +136,7 @@ Get-FileHash .\VideoTools-Setup-0.16.0.exe -Algorithm SHA256
 
 ### Installation
 
-1. Download `VideoTools-Setup-0.16.0.exe` from [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
+1. Download `VideoTools-Setup-0.16.1.exe` from [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
 2. Run the installer and choose the interface language.
 3. Done — a shortcut appears in the Start menu (and on the desktop if selected).
 
@@ -155,14 +155,14 @@ choco install videotools -y
 
 The installer is not digitally signed, so Windows SmartScreen may warn you: click **More info → Run anyway**.
 
-**Current version:** 0.16.0
-**Installer size:** 300,598,418 bytes
-**SHA-256:** `fb31a0b0ea006da5533f184cad2e1e5e75ed37713dd833cef40d0e655250ea01`
+**Current version:** 0.16.1
+**Installer size:** 300,604,221 bytes
+**SHA-256:** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
 
 Verify the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\VideoTools-Setup-0.16.0.exe -Algorithm SHA256
+Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
 ```
 
 ### Feedback
@@ -211,7 +211,7 @@ Proprietary software. The source code is not published. See [LICENSE](LICENSE) f
 
 ### Installation
 
-1. Laden Sie `VideoTools-Setup-0.16.0.exe` von [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest) herunter.
+1. Laden Sie `VideoTools-Setup-0.16.1.exe` von [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest) herunter.
 2. Starten Sie den Installer und wählen Sie die Oberflächensprache.
 3. Fertig — die Verknüpfung erscheint im Startmenü (und auf dem Desktop, falls ausgewählt).
 
@@ -230,14 +230,14 @@ choco install videotools -y
 
 Der Installer ist nicht digital signiert; Windows SmartScreen kann warnen: klicken Sie auf **„Weitere Informationen“ → „Trotzdem ausführen“**.
 
-**Aktuelle Version:** 0.16.0
-**Größe des Installers:** 300 598 418 Bytes
-**SHA-256:** `fb31a0b0ea006da5533f184cad2e1e5e75ed37713dd833cef40d0e655250ea01`
+**Aktuelle Version:** 0.16.1
+**Größe des Installers:** 300 604 221 Bytes
+**SHA-256:** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
 
 Hash in PowerShell prüfen:
 
 ```powershell
-Get-FileHash .\VideoTools-Setup-0.16.0.exe -Algorithm SHA256
+Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
 ```
 
 ### Feedback
@@ -286,7 +286,7 @@ Proprietäre Software. Der Quellcode wird nicht veröffentlicht. Bedingungen sie
 
 ### Instalación
 
-1. Descarga `VideoTools-Setup-0.16.0.exe` desde [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
+1. Descarga `VideoTools-Setup-0.16.1.exe` desde [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
 2. Ejecuta el instalador y elige el idioma de la interfaz.
 3. Listo — el acceso directo aparece en el menú Inicio (y en el escritorio si lo marcas).
 
@@ -305,14 +305,14 @@ choco install videotools -y
 
 El instalador no está firmado digitalmente, así que Windows SmartScreen puede avisar: pulsa **«Más información» → «Ejecutar de todos modos»**.
 
-**Versión actual:** 0.16.0
-**Tamaño del instalador:** 300 598 418 bytes
-**SHA-256:** `fb31a0b0ea006da5533f184cad2e1e5e75ed37713dd833cef40d0e655250ea01`
+**Versión actual:** 0.16.1
+**Tamaño del instalador:** 300 604 221 bytes
+**SHA-256:** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
 
 Comprobar el hash en PowerShell:
 
 ```powershell
-Get-FileHash .\VideoTools-Setup-0.16.0.exe -Algorithm SHA256
+Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
 ```
 
 ### Comentarios
@@ -361,7 +361,7 @@ Software propietario. El código fuente no se publica. Consulta [LICENSE](LICENS
 
 ### 安装
 
-1. 从 [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest) 下载 `VideoTools-Setup-0.16.0.exe`。
+1. 从 [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest) 下载 `VideoTools-Setup-0.16.1.exe`。
 2. 运行安装程序并选择界面语言。
 3. 完成——开始菜单会创建快捷方式（勾选后也会在桌面创建）。
 
@@ -380,14 +380,14 @@ choco install videotools -y
 
 安装程序没有数字签名，Windows SmartScreen 可能会提示：点击 **「更多信息」→「仍要运行」**。
 
-**当前版本：** 0.16.0
-**安装包大小：** 300 598 418 字节
-**SHA-256：** `fb31a0b0ea006da5533f184cad2e1e5e75ed37713dd833cef40d0e655250ea01`
+**当前版本：** 0.16.1
+**安装包大小：** 300 604 221 字节
+**SHA-256：** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
 
 在 PowerShell 中校验：
 
 ```powershell
-Get-FileHash .\VideoTools-Setup-0.16.0.exe -Algorithm SHA256
+Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
 ```
 
 ### 反馈
