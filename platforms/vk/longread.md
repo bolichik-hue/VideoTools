@@ -47,7 +47,7 @@ Video Tools — одна локальная программа без рекла
 
 ## Как установить
 
-1. Скачайте установщик: https://bolik.online/videotools.php?utm_source=vk&utm_medium=article&utm_campaign=videotools
+1. Скачайте установщик: https://soft.bolik.online/index.php?slug=videotools&utm_source=vk&utm_medium=article&utm_campaign=videotools
    Зеркало: https://github.com/bolichik-hue/VideoTools/releases/latest?utm_source=vk&utm_medium=article&utm_campaign=videotools
 2. Запустите `VideoTools-Setup-0.15.0.exe` и выберите язык.
 3. Готово: ярлык появится в меню «Пуск».
@@ -64,12 +64,12 @@ Video Tools — одна локальная программа без рекла
 
 Программа написана на Python (Tkinter + CustomTkinter), видео обрабатывает ffmpeg, собирается через PyInstaller, установщик — Inno Setup. Внутри 75 автотестов. Исходный код не публикуется, но описание, скриншоты и релизы открыты на GitHub: https://github.com/bolichik-hue/VideoTools
 
-На сайте https://bolik.online/videotools.php есть ещё онлайн-версия конвертера: она работает прямо в браузере и подходит для коротких клипов.
+На сайте https://soft.bolik.online/index.php?slug=videotools есть ещё онлайн-версия конвертера: она работает прямо в браузере и подходит для коротких клипов.
 
 ## Обратная связь
 
 Если что-то не работает или не хватает формата — напишите в комментариях к этому посту, в GitHub Issues или через форму «Сообщить о проблеме» в самой программе.
 
-Скачать: https://bolik.online/videotools.php?utm_source=vk&utm_medium=article&utm_campaign=videotools
+Скачать: https://soft.bolik.online/index.php?slug=videotools&utm_source=vk&utm_medium=article&utm_campaign=videotools
 
 #VideoTools #конвертервидео #видеомонтаж #Windows #бесплатныепрограммы

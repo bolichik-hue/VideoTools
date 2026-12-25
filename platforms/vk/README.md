@@ -1,17 +1,20 @@
 # ВКонтакте — оформление сообщества «Bolik online»
 
 Сообщество: https://vk.com/bolik_online · id `-191694388` · screen_name `bolik_online`
-Статус на 18.12.2026
+Статус на 21.12.2026
 
-## Текущее состояние (по VK API, обновлено 18.12.2026)
+## Текущее состояние (обновлено 21.12.2026, внедрено на страницу)
 
 - **Название:** Bolik online
-- **Описание:** обновлено на брендовое описание «Болик онлайн — каталог проверенных программ для Windows…» со ссылками на сайт, Дзен, Хабр и GitHub
-- **Статус:** пусто — нужно установить вручную в настройках сообщества
+- **Тип:** публичная страница (page)
+- **Описание:** брендовое описание «Болик онлайн — каталог проверенных программ для Windows…» со ссылками на сайт, Дзен, Хабр (профиль автора) и GitHub
+- **Статус:** пусто — поле статуса для публичной страницы в настройках VK не найдено, API параметр `status` не сохраняет
 - **Сайт:** `https://bolik.online` — установлен
-- **Ссылки (блок сообщества):** пусто — API VK не позволяет изменить, нужно добавить вручную в настройках
-- **Обложка:** обновлена на брендовую `platforms/vk/cover.jpg` (1590×400)
-- **Аватар:** пока старый фиолетовый логотип «B» с `bolik.online` — заменить на `platforms/vk/avatar.png`
+- **Кнопка действия:** включена — «Открыть сайт» → `https://bolik.online`
+- **Ссылки (блок сообщества):** добавлены 7 ссылок — Сайт и каталог, Дзен, Хабр, GitHub, Video Tools, Скачать Video Tools, Статья о Video Tools
+- **Обложка:** обновлена 21.12.2026 — современная версия с фоном от Nano Banana (`platforms/vk/cover_nano.jpg`, 1590×400): графит + жёлтый граффити-фон, белая наклейка с фирменным цветным логотипом, `BOLIK ONLINE`, «программы · статьи · мультфильмы», пилюля `bolik.online`
+- **Аватар:** обновлён 21.12.2026 — `platforms/vk/avatar_nano.png` (Nano Banana + цветной логотип), загружен через веб-интерфейс сообщества
+- **Закреплённый пост:** https://vk.com/wall-191694388_2 — закреплён
 - **Участников:** 1
 - **Опубликовано:**
   - пост «Вышла Video Tools 0.15.0» — https://vk.com/wall-191694388_2 (18.12.2026)
@@ -21,11 +24,11 @@
 
 ### 1. Основные поля
 
-- **Название:** `Bolik online` — оставить (бренд сообщества, под ним выходят программы Bolik.inc разных направлений)
-- **Позиционирование:** не только видео, а каталог программ для Windows по разным направлениям: видео, аудио, графика, разработка, AI, утилиты, драйверы.
+- **Название:** `Bolik online` — оставить (бренд сообщества, под ним выходят программы, статьи и мультфильмы Bolik.inc)
+- **Позиционирование:** каталог проверенных программ для Windows и контент бренда: программы, статьи, мультфильмы.
 - **Статус (до 140 символов):**
   `Каталог проверенных программ для Windows: видео, аудио, графика, разработка, AI, утилиты и драйверы — bolik.online`
-- **Описание сообщества:**
+- **Описание сообщества (актуальное, уже применено):**
 
 ```text
 Болик онлайн — каталог проверенных программ для Windows: видео, аудио, графика, разработка, AI, утилиты и драйверы.
@@ -34,7 +37,7 @@
 
 Сайт и каталог: https://bolik.online
 Дзен: https://dzen.ru/id/6b251228e135cb44ad39f178
-Хабр: https://habr.com/ru/sandbox/321074/
+Хабр: https://habr.com/ru/users/bolichik/
 GitHub: https://github.com/bolichik-hue
 ```
 
@@ -42,35 +45,38 @@ GitHub: https://github.com/bolichik-hue
 - **Ссылки (раздел «Ссылки»):**
   1. Сайт и каталог — `https://bolik.online`
   2. Дзен — `https://dzen.ru/id/6b251228e135cb44ad39f178`
-  3. Хабр — `https://habr.com/ru/sandbox/321074/`
+  3. Хабр — `https://habr.com/ru/users/bolichik/`
   4. GitHub — `https://github.com/bolichik-hue`
-  5. VideoTools — `https://bolik.online/videotools.php?utm_source=vk&utm_medium=social&utm_campaign=videotools`
+  5. VideoTools — `https://soft.bolik.online/index.php?slug=videotools&utm_source=vk&utm_medium=social&utm_campaign=videotools`
   6. GitHub Releases VideoTools — `https://github.com/bolichik-hue/VideoTools/releases/latest`
   7. Статья о Video Tools — `https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla`
 
 ### 2. Графика
 
-- **Обложка:** `platforms/vk/cover.png` / `cover.jpg` — 1590×400, тёмно-синий градиент в стиле сайта, логотип Bolik, крупный `Bolik online`, подзаголовок про программы для Windows разных направлений и адрес `bolik.online`. Ключевые элементы — в центральной безопасной зоне 1190×400.
-- **Аватар:** `platforms/vk/avatar.png` — 400×400, новый логотип Bolik на тёмно-синем фоне, рассчитан на круглую обрезку VK.
-- **Исходники для пересборки:** `platforms/vk/make_assets.py` (Pillow, использует `..\bolik.online\upload_fixed\assets\logo_small.png`).
+- **Обложка (Nano Banana):** `platforms/vk/cover_nano.png` / `cover_nano.jpg` — 1590×400. Фон сгенерирован Nano Banana (`gemini-3-pro-image`), поверх — цветной фирменный логотип на белой наклейке (цветной знак `platforms/common/logo_mark_color.png`), `BOLIK ONLINE`, «программы · статьи · мультфильмы», `bolik.online`. Загружена в сообщество 21.12.2026.
+- **Аватар (Nano Banana):** `platforms/vk/avatar_nano.png` — 400×400 (мастер `platforms/vk/ai/avatar_nano_master.png` 1024×1024, проверка круга — `ai/avatar_nano_circle_preview.png`). Фон и композиция — Nano Banana + фирменный логотип.
+- **Исходники Nano Banana:** фоны `platforms/vk/ai/nano_cover_bg.jpg` (2064×512) и `ai/nano_avatar_bg.jpg` (1024×1024). Сборка: `python platforms\vk\make_vk_nano.py`.
+- **Базовый вариант (Pillow, navy):** `platforms/vk/cover.png` / `cover.jpg`, `avatar.png` — 1590×400 и 400×400; пересборка `python platforms\make_platforms.py vk` (стиль — `platforms/brandlib.py`). Старый скрипт `platforms/vk/make_assets.py` оставлен для истории.
+- **Баннеры и шаблоны для контента:** `platforms/templates/` (карточки программ, обложки статей, превью мультфильмов).
 
 ### 3. Разделы и наполнение
 
 - **Статьи:** опубликованная статья уже есть; текст для повторной публикации/обновления — `platforms/vk/longread.md`
-- **Пост:** закрепить пост https://vk.com/wall-191694388_2, если ещё не закреплён
+- **Пост:** закрепить пост https://vk.com/wall-191694388_2 вручную (или пользовательским токеном `VK_USER_TOKEN`: `node vk.mjs api wall.pin owner_id=-191694388 post_id=2`; с ключом сообщества метод недоступен — ошибка [27])
 - **Сообщения:** включить, если нужно принимать обращения
 - **Обсуждения:** не обязательны на старте
 - **Кросспост:** после оформления — анонс в тематические сообщества (софт для Windows, видеомонтаж), без спама, 1–2 группы в день
 
 ## Чек-лист
 
-- [x] Обновить описание сообщества (текст выше, с ссылками на Дзен и Хабр)
-- [ ] Установить статус сообщества
+- [x] Обновить описание сообщества (текст выше, ссылки на Дзен, Хабр и GitHub)
+- [x] Установить статус сообщества — поле недоступно для публичной страницы (API `status` не сохраняет)
 - [x] Указать сайт `https://bolik.online`
-- [ ] Добавить ссылки в блок сообщества: сайт, Дзен, Хабр, GitHub, VideoTools (только через веб-интерфейс)
-- [x] Загрузить новую обложку `platforms/vk/cover.jpg`
-- [ ] Загрузить новый аватар `platforms/vk/avatar.png` (через веб-интерфейс сообщества)
-- [ ] Проверить, что пост https://vk.com/wall-191694388_2 закреплён
+- [x] Добавить ссылки в блок сообщества — 7 ссылок (21.12.2026)
+- [x] Кнопка действия «Открыть сайт» → `https://bolik.online` (21.12.2026)
+- [x] Загрузить новую обложку `platforms/vk/cover_nano.jpg` (21.12.2026)
+- [x] Загрузить новый аватар `platforms/vk/avatar_nano.png` (21.12.2026)
+- [x] Закрепить пост https://vk.com/wall-191694388_2 (21.12.2026)
 - [ ] Проверить отображение обложки на мобильном и десктопе
 
 ## Как применить
@@ -79,13 +85,15 @@ CLI находится в `..\vk.bolik.online`, токен сообщества 
 
 - Проверка: `node vk.mjs check`
 - Информация: `node vk.mjs info`
-- Описание: `node vk.mjs edit --desc "Программы для Windows от Bolik.inc. ..." --yes`
+- Описание: `node vk.mjs edit --desc "..." --yes`
 - Обложка: `node vk.mjs cover D:\...\publisher\platforms\vk\cover.jpg --yes`
+- Закреп поста (нужен `VK_USER_TOKEN`): `node vk.mjs api wall.pin owner_id=-191694388 post_id=2`
 
-Статус, сайт, ссылки и аватар через текущий CLI не меняются — их нужно обновить в настройках сообщества VK.
+Статус, ссылки и аватар через текущий CLI не меняются — их нужно обновить в настройках сообщества VK.
 
 ## Связанные материалы
 
 - Исходный текст постов и статьи: `..\promo\07-vk.md`
 - Скриншоты для статьи: `screenshots/convert.png`, `screenshots/merge.png`, `screenshots/formats.png`
 - Общий реестр площадок: `PLATFORMS.md`
+- Фирменный стиль: `platforms/BRAND.md`
