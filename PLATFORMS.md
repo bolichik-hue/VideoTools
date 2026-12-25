@@ -43,7 +43,7 @@
 | Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Оформлено 21.12.2026; статья заменена 24.12.2026 на живую версию и дополнена 24.12.2026: 7 скриншотов в тексте, разделы о справке, 5 языках и мини-плеере: https://dzen.ru/a/ayUSdYc7thn0R0rz | Новые статьи с обложками; обложки/баннера канала в Дзене нет |
 | Habr | Аккаунт `bolichik` (read-only, 1 уровень) · https://habr.com/ru/sandbox/322148/ | Прозаическая версия (322148) отклонена 24.12.2026 по п.4 Правил: текст сгенерирован нейросетью. Ранее: 321074 отклонена 19.12.2026; 321644 отклонена 23.12.2026 по п.3 (списки). На Habr — пауза: нужен собственный авторский текст, AI допустим только для КДПВ и как небольшая добавка к большой авторской статье | Не публиковать сгенерированный текст повторно (риск ограничения аккаунта); при желании — писать самому |
 | AlternativeTo | https://alternativeto.net/ | Заявка не отправлена: для «Add app» нужен вход в аккаунт AlternativeTo, в браузере сессии не залогинен | Войти в аккаунт и заполнить карточку по `..\promo\02-alternativeto.md` (текст готов под 0.16.1) |
-| Softpedia | https://www.softpedia.com/ | Заявка не отправлена | Отправить по `..\promo\03-softpedia-majorgeeks.md` |
+| Softpedia | https://www.softpedia.com/ | Заявка не отправлена: сайт закрыт Cloudflare-проверкой (браузер застревает на «Выполнение проверки безопасности») | Отправить вручную по `..\promo\03-softpedia-majorgeeks.md` (текст обновлён под 0.16.1) |
 | MajorGeeks | https://www.majorgeeks.com/ | Заявка не отправлена | Отправить по `..\promo\03-softpedia-majorgeeks.md` |
 | itch.io | Планируется `bolichik.itch.io/video-tools` | Страница не создана | Создать по `..\promo\04-itchio.md` |
 | Microsoft Store | https://partner.microsoft.com/ | Только план MSIX-упаковки | Подготовить пакет, иконки, политику, карточку по `..\promo\05-microsoft-store-plan.md` |
@@ -126,7 +126,7 @@
 ### Каталоги и магазины
 
 - **AlternativeTo** — карточка не отправлена: нужен вход в аккаунт AlternativeTo; текст под 0.16.1: `..\promo\02-alternativeto.md`
-- **Softpedia / MajorGeeks** — заявки не отправлены, тексты: `..\promo\03-softpedia-majorgeeks.md`
+- **Softpedia / MajorGeeks** — заявки не отправлены: Softpedia блокирует Cloudflare-проверкой; тексты обновлены под 0.16.1: `..\promo\03-softpedia-majorgeeks.md`
 - **itch.io** — страница не создана, план: `..\promo\04-itchio.md` (планируемый URL `bolichik.itch.io/video-tools`)
 - **Microsoft Store** — план MSIX-упаковки и чек-лист: `..\promo\05-microsoft-store-plan.md`
 - **Chocolatey** — пакет `videotools 0.16.1` отправлен 25.12.2026 в Chocolatey Community (https://community.chocolatey.org/packages/videotools/0.16.1), проходит автопроверку/модерацию; ранее опубликованный `0.15.0` остаётся доступен. Исходники в `..\promo\06-chocolatey` и https://github.com/bolichik-hue/chocolatey-videotools
@@ -162,3 +162,4 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - **25.12.2026** — анонс 0.16.1: пост в VK https://vk.com/wall-191694388_5 и статья в Дзене https://dzen.ru/a/ay5Ta0TFqEiIkW00; материалы и релиз закоммичены в promo, video_merger и publisher.
 - **25.12.2026** — пункт 9: новый пост VK про 0.16.1 закреплён в сообществе (старый пост 0.15.0 больше не закреплён).
 - **25.12.2026** — пункт 4 (AlternativeTo): сайт требует вход в аккаунт для «Add app»; в браузере сессии не залогинен. Текст карточки обновлён под 0.16.1 (размер ~300 МБ, 7 скриншотов).
+- **25.12.2026** — пункт 5 (Softpedia): сайт закрыт Cloudflare-проверкой, форма недоступна; текст заявки обновлён под 0.16.1 (версия, дата, размер, SHA-256, 7 скриншотов, список изменений).
