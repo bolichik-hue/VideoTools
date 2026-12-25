@@ -45,7 +45,7 @@
 | AlternativeTo | https://alternativeto.net/ | Заявка не отправлена: для «Add app» нужен вход в аккаунт AlternativeTo, в браузере сессии не залогинен | Войти в аккаунт и заполнить карточку по `..\promo\02-alternativeto.md` (текст готов под 0.16.1) |
 | Softpedia | https://www.softpedia.com/ | Заявка не отправлена: сайт закрыт Cloudflare-проверкой (браузер застревает на «Выполнение проверки безопасности») | Отправить вручную по `..\promo\03-softpedia-majorgeeks.md` (текст обновлён под 0.16.1) |
 | MajorGeeks | https://www.majorgeeks.com/ | Заявка не отправлена: на сайте не найдено публичной формы «Submit Software» (только поиск и подписка) — нужен прямой контакт с редакцией | Связаться с редакцией вручную; текст готов в `..\promo\03-softpedia-majorgeeks.md` (0.16.1) |
-| itch.io | Планируется `bolichik.itch.io/video-tools` | Страница не создана: itch.io не открылся из браузера/по таймауту, плюс нужен вход в аккаунт itch.io | Создать страницу вручную по `..\promo\04-itchio.md` (текст обновлён под 0.16.1) |
+| itch.io | Планируется `bolichik.itch.io/video-tools` | Вход выполнен через Yandex Browser (bolichik-hue), черновик `itch.io/game/edit/5750771` заполнен, обложка загружена; загрузка установщика падает с `net::ERR_CONNECTION_CLOSED` / Server error (0), затем сайт тоже отдаёт ERR_CONNECTION_CLOSED — публикация не завершена | Повторить загрузку файла при стабильном соединении с itch.io; текст в `..\promo\04-itchio.md` (0.16.1) |
 | Microsoft Store | https://partner.microsoft.com/ | Не опубликовано: нужен вход в аккаунт Microsoft Partner Center и сборка MSIX (MakeAppx/SDK в PATH не найдены); в сессии Partner Center не залогинен | Подготовить MSIX и карточку по `..\promo\05-microsoft-store-plan.md` (обновлён под 0.16.1), затем загрузить в Partner Center вручную |
 
 ## Графика площадок
@@ -127,7 +127,7 @@
 
 - **AlternativeTo** — карточка не отправлена: нужен вход в аккаунт AlternativeTo; текст под 0.16.1: `..\promo\02-alternativeto.md`
 - **Softpedia / MajorGeeks** — заявки не отправлены: Softpedia блокирует Cloudflare-проверкой; тексты обновлены под 0.16.1: `..\promo\03-softpedia-majorgeeks.md`
-- **itch.io** — страница не создана; сайт не открылся (таймаут) и нужен вход в аккаунт; план и текст обновлены под 0.16.1: `..\promo\04-itchio.md`
+- **itch.io** — вход выполнен через Yandex Browser (аккаунт `bolichik-hue`), черновик проекта `Video Tools` открыт (`itch.io/game/edit/5750771`): заполнены название, URL `video-tools`, описание, классификация Tools, AI disclosure No, загружена обложка. Загрузка установщика и тестового файла падает с `net::ERR_CONNECTION_CLOSED` / Server error (0), после чего сайт тоже недоступен с той же ошибкой. Публикация не завершена; материалы: `..\promo\04-itchio.md` (0.16.1)
 - **Microsoft Store** — план MSIX-упаковки и чек-лист: `..\promo\05-microsoft-store-plan.md`
 - **Chocolatey** — пакет `videotools 0.16.1` отправлен 25.12.2026 в Chocolatey Community (https://community.chocolatey.org/packages/videotools/0.16.1), проходит автопроверку/модерацию; ранее опубликованный `0.15.0` остаётся доступен. Исходники в `..\promo\06-chocolatey` и https://github.com/bolichik-hue/chocolatey-videotools
 
@@ -166,3 +166,4 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - **25.12.2026** — пункт 6 (MajorGeeks): публичной формы «Submit Software» на сайте не найдено (только поиск и подписка на рассылку); заявка не отправлена, нужен прямой контакт с редакцией. Текст заявки готов под 0.16.1.
 - **25.12.2026** — пункт 7 (itch.io): сайт не открылся (таймаут) и требуется вход в аккаунт; страница не создана. Текст и параметры страницы обновлены под 0.16.1.
 - **25.12.2026** — пункт 8 (Microsoft Store): публикация невозможна без аккаунта Microsoft Partner Center (вход не выполнен) и сборки MSIX; MakeAppx/SDK в PATH не найдены. План упаковки обновлён под 0.16.1, пакет не собран.
+- **25.12.2026** — itch.io: через Yandex Browser вход выполнен, черновик `Video Tools` (id 5750771) заполнен и обложка загружена; загрузка установщика падает с `net::ERR_CONNECTION_CLOSED` / Server error (0), сайт также отдаёт ERR_CONNECTION_CLOSED. Публикация не завершена.
