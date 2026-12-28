@@ -1,6 +1,6 @@
 # Video Tools — реестр площадок и оформления
 
-Обновлено: **25.12.2026**
+Обновлено: **28.12.2026**
 Рабочая папка: `publisher` · материалы и заготовки: `..\promo` · сайт: `..\bolik.online` · VK CLI: `..\vk.bolik.online`
 
 ## Общие данные продукта
@@ -8,15 +8,15 @@
 - **Бренд / каталог:** Болик онлайн (Bolik online) — каталог проверенных программ для Windows: видео, аудио, графика, разработка, AI, утилиты и драйверы
 - **Сайт бренда:** https://bolik.online
 - **Название флагманского продукта:** Video Tools
-- **Версия:** 0.16.1 (25.12.2026)
+- **Версия:** 0.17.0 (25.12.2026)
 - **Автор / издатель:** Болеслав Байков (Bolik.inc), © 2026
 - **Платформа:** Windows 10/11 (64-бит)
 - **Лицензия:** проприетарная / freeware, исходный код не публикуется
 - **Сайт:** https://soft.bolik.online/index.php?slug=videotools
 - **GitHub:** https://github.com/bolichik-hue/VideoTools
 - **Скачать:** https://github.com/bolichik-hue/VideoTools/releases/latest
-- **Установщик:** `VideoTools-Setup-0.16.1.exe`, 300 604 221 байт
-- **SHA-256:** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
+- **Установщик:** `VideoTools-Setup-0.17.0.exe`, 301 238 207 байт
+- **SHA-256:** `bee097673fd6f14da338e3921fc281807a90dee5bbd8a50b6237b70149516a5b`
 - **Скриншоты:** `screenshots/convert.png`, `screenshots/merge.png`, `screenshots/formats.png`, `screenshots/help_guide.png`, `screenshots/help_ffmpeg.png`, `screenshots/languages.png`, `screenshots/miniplayer.png`
 - **Raw-ссылки на скриншоты:**
   - https://raw.githubusercontent.com/bolichik-hue/VideoTools/main/screenshots/convert.png
@@ -32,12 +32,12 @@
 | Площадка | Аккаунт / ссылка | Статус | Следующий шаг |
 |---|---|---|---|
 | Сайт каталога (soft.bolik.online) | https://soft.bolik.online/index.php?slug=videotools | Работает | Проверить оформление страницы и будущую политику конфиденциальности |
-| GitHub — VideoTools | https://github.com/bolichik-hue/VideoTools | Готово: README, LICENSE, скриншоты, релиз v0.16.1 | Поддерживать при релизах |
-| GitHub — Releases | https://github.com/bolichik-hue/VideoTools/releases/latest | v0.16.1 опубликован 25.12.2026; установщик 300 604 221 байт; v0.16.0 — 1 скачивание, v0.15.0 — 21 скачивание | — |
-| GitHub — Scoop bucket | https://github.com/bolichik-hue/scoop-bucket | Обновлён до 0.16.1 (25.12.2026), установка проверена 17.12.2026 | — |
-| GitHub — Chocolatey-исходники | https://github.com/bolichik-hue/chocolatey-videotools | Обновлён до 0.16.1 (25.12.2026) | — |
+| GitHub — VideoTools | https://github.com/bolichik-hue/VideoTools | Готово: README, LICENSE, скриншоты, релиз v0.17.0 | Поддерживать при релизах |
+| GitHub — Releases | https://github.com/bolichik-hue/VideoTools/releases/latest | v0.17.0 опубликован 28.12.2026; установщик 301 238 207 байт, SHA-256 `bee09767…`; ранее v0.16.1 (300 604 221 байт) | — |
+| GitHub — Scoop bucket | https://github.com/bolichik-hue/scoop-bucket | Обновлён до 0.17.0 (28.12.2026); установка проверялась 17.12.2026 | — |
+| GitHub — Chocolatey-исходники | https://github.com/bolichik-hue/chocolatey-videotools | Обновлён до 0.17.0 (28.12.2026) | — |
 | winget | PR #509548: https://github.com/microsoft/winget-pkgs/pull/509548 | OPEN; PR обновлён до 0.16.1 (25.12.2026, `winget validate` OK), ждёт модератора | Проверить статус PR |
-| Chocolatey Community | https://community.chocolatey.org/packages/videotools/0.16.1 | Пакет `videotools 0.16.1` отправлен 25.12.2026, проходит автопроверку/модерацию; ранее опубликован `0.15.0` | Проверить статус модерации |
+| Chocolatey Community | https://community.chocolatey.org/packages/videotools/0.16.1 | Пакет `videotools 0.16.1` отправлен 25.12.2026, проходит автопроверку/модерацию; ранее опубликован `0.15.0`; `0.17.0` в community не отправлен | Отправить `videotools 0.17.0` через `choco push` (нужен API-ключ) |
 | ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Оформлено 21.12.2026: обложка и аватар Nano Banana с цветным логотипом, описание, 7 ссылок, кнопка «Открыть сайт», пост Video Tools закреплён | Проверить обложку на мобильном; статус полю недоступен для публичной страницы |
 | ВКонтакте — статья | https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla | Опубликована 18.12.2026 | Черновик переписанной статьи под 0.17.0: `platforms/vk/longread.md` (28.12.2026) |
 | Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Оформлено 21.12.2026; статья заменена 24.12.2026 на живую версию и дополнена 24.12.2026: 7 скриншотов в тексте, разделы о справке, 5 языках и мини-плеере: https://dzen.ru/a/ayUSdYc7thn0R0rz | Новые статьи с обложками; обложки/баннера канала в Дзене нет. Черновик переписанной статьи под 0.17.0: `platforms/dzen/article.md` (28.12.2026) |
@@ -77,8 +77,8 @@
 
 - Аккаунт: `bolichik-hue` (ID `370320820`, noreply: `370320820+bolichik-hue@users.noreply.github.com`)
 - Репозиторий: https://github.com/bolichik-hue/VideoTools
-- Релиз: https://github.com/bolichik-hue/VideoTools/releases/tag/v0.16.1
-- Прямая ссылка на установщик: https://github.com/bolichik-hue/VideoTools/releases/download/v0.16.1/VideoTools-Setup-0.16.1.exe
+- Релиз: https://github.com/bolichik-hue/VideoTools/releases/tag/v0.17.0
+- Прямая ссылка на установщик: https://github.com/bolichik-hue/VideoTools/releases/download/v0.17.0/VideoTools-Setup-0.17.0.exe
 - Issues: https://github.com/bolichik-hue/VideoTools/issues
 - Scoop bucket: https://github.com/bolichik-hue/scoop-bucket
   - `scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket`
@@ -172,4 +172,5 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - **25.12.2026** — Softpedia: заявка Video Tools 0.16.1 отправлена через `user/submit.html`, сайт ответил «Submission successful!» (очередь до 30 дней).
 - **25.12.2026** — Microsoft Store: вход в Partner Center выполнен через Yandex Browser, но у аккаунта нет workspace «Apps and games» (только «My access») — требуется регистрация/подключение developer-аккаунта. `makeappx.exe` и `signtool.exe` найдены в Windows Kits; MSIX ещё не собран.
 - **25.12.2026** — Microsoft Store: запущена регистрация на storedeveloper.microsoft.com — выбран тип «Индивидуальный разработчик» (бесплатно), вход Microsoft выполнен (Boleslav Baykov, boleslav-baykov@yandex.ru); остановились на шаге «Проверка личности» (нужны документ и селфи).
-- **28.12.2026** — статьи для VK и Дзена переписаны под актуальную 0.17.0 (черновики: `platforms/vk/longread.md`, `platforms/dzen/article.md`; фактологический бриф — `articles/analyst_brief.md`): добавлены возможности 0.16.0–0.17.0, 105 автотестов, установщик 301 238 207 байт, SHA-256 `bee09767…`; сайт указан основной ссылкой, GitHub — зеркалом (на GitHub сейчас v0.16.1, релиза 0.17.0 там нет; в Scoop и Chocolatey тоже 0.16.1). Версия 0.17.0 отдаётся сайтом и `version.json`, но README/PLATFORMS ещё описывают 0.16.1.
+- **28.12.2026** — статьи для VK и Дзена переписаны под актуальную 0.17.0 (черновики: `platforms/vk/longread.md`, `platforms/dzen/article.md`; фактологический бриф — `articles/analyst_brief.md`): добавлены возможности 0.16.0–0.17.0, 105 автотестов, установщик 301 238 207 байт, SHA-256 `bee09767…`.
+- **28.12.2026** — GitHub: опубликован релиз v0.17.0 (`VideoTools-Setup-0.17.0.exe`, 301 238 207 байт, SHA-256 `bee09767…`, 5 языков описания); README на 5 языках обновлён на 0.17.0 (версия, размер, SHA-256, новые возможности); Scoop bucket и Chocolatey-исходники обновлены до 0.17.0; статьи VK/Дзена и PLATFORMS синхронизированы. Chocolatey Community `0.17.0` не отправлен (нужен API-ключ).
