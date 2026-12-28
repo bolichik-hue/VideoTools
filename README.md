@@ -49,6 +49,11 @@
 - **Пробный фрагмент:** 10 секунд из середины файла и оценка итогового размера.
 - **Паспорт файла:** отчёт ffprobe — контейнер, потоки, битрейты, кадры.
 - **Извлечение аудио:** из видео и целых папок.
+- **Аудио в конвертере:** MP3, M4A, FLAC, OGG, Opus и WAV как обычный выход.
+- **HDR → SDR:** тонмаппинг для SDR-выходов.
+- **Пакетная работа:** слежение за папкой с профилем для каждой папки и удалением исходника, параллельная конвертация, отчёт CSV/JSON.
+- **Пресеты JSON:** экспорт и импорт своих пресетов.
+- **Командная строка:** VideoTools-cli.exe — `convert`, `audio`, `watch`, `probe`, `--jobs`.
 - **Обновления:** прямо из программы, с докачкой и проверкой SHA-256.
 - **Интерфейс и справка на 5 языках:** русский, English, Deutsch, Español, 中文.
 - **Дополнительно:** диагностика, встроенная форма обратной связи, мини-плеер.
@@ -61,7 +66,7 @@
 
 ### Установка
 
-1. Скачайте `VideoTools-Setup-0.16.1.exe` со страницы [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
+1. Скачайте `VideoTools-Setup-0.17.0.exe` со страницы [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
 2. Запустите установщик и выберите язык интерфейса.
 3. Готово — ярлык появится в меню «Пуск» (и на рабочем столе, если отметить).
 
@@ -80,14 +85,14 @@ choco install videotools -y
 
 Установщик не подписан цифровой подписью, поэтому Windows SmartScreen может предупредить: нажмите **«Подробнее» → «Всё равно запустить»**.
 
-**Текущая версия:** 0.16.1
-**Размер установщика:** 300 604 221 байт
-**SHA-256:** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
+**Текущая версия:** 0.17.0
+**Размер установщика:** 301 238 207 байт
+**SHA-256:** `bee097673fd6f14da338e3921fc281807a90dee5bbd8a50b6237b70149516a5b`
 
 Проверить хеш в PowerShell:
 
 ```powershell
-Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
+Get-FileHash .\VideoTools-Setup-0.17.0.exe -Algorithm SHA256
 ```
 
 ### Обратная связь
@@ -124,6 +129,11 @@ Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
 - **Test clip:** 10 seconds from the middle and an estimate of the final size.
 - **File report:** ffprobe report — container, streams, bitrates, frames.
 - **Audio extraction:** from videos and whole folders.
+- **Audio in the converter:** MP3, M4A, FLAC, OGG, Opus and WAV as a regular output.
+- **HDR → SDR:** tone mapping for SDR outputs.
+- **Batch work:** folder watching with per-folder profiles and source deletion on success, parallel conversion, CSV/JSON report.
+- **JSON presets:** export and import your own presets.
+- **Command line:** VideoTools-cli.exe — `convert`, `audio`, `watch`, `probe`, `--jobs`.
 - **Updates:** built into the app, with resumable downloads and SHA-256 verification.
 - **Interface and help in 5 languages:** Russian, English, German, Spanish, Chinese.
 - **Extras:** diagnostics, in-app feedback form, mini-player.
@@ -136,7 +146,7 @@ Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
 
 ### Installation
 
-1. Download `VideoTools-Setup-0.16.1.exe` from [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
+1. Download `VideoTools-Setup-0.17.0.exe` from [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
 2. Run the installer and choose the interface language.
 3. Done — a shortcut appears in the Start menu (and on the desktop if selected).
 
@@ -155,14 +165,14 @@ choco install videotools -y
 
 The installer is not digitally signed, so Windows SmartScreen may warn you: click **More info → Run anyway**.
 
-**Current version:** 0.16.1
-**Installer size:** 300,604,221 bytes
-**SHA-256:** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
+**Current version:** 0.17.0
+**Installer size:** 301,238,207 bytes
+**SHA-256:** `bee097673fd6f14da338e3921fc281807a90dee5bbd8a50b6237b70149516a5b`
 
 Verify the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
+Get-FileHash .\VideoTools-Setup-0.17.0.exe -Algorithm SHA256
 ```
 
 ### Feedback
@@ -199,6 +209,11 @@ Proprietary software. The source code is not published. See [LICENSE](LICENSE) f
 - **Testclip:** 10 Sekunden aus der Mitte und eine Schätzung der Endgröße.
 - **Dateibericht:** ffprobe-Bericht — Container, Streams, Bitraten, Frames.
 - **Audioextraktion:** aus Videos und ganzen Ordnern.
+- **Audio im Konverter:** MP3, M4A, FLAC, OGG, Opus und WAV als normale Ausgabe.
+- **HDR → SDR:** Tonemapping für SDR-Ausgaben.
+- **Stapelverarbeitung:** Ordnerüberwachung mit eigenem Profil je Ordner und Löschen der Quelle nach Erfolg, parallele Konvertierung, CSV/JSON-Bericht.
+- **JSON-Presets:** Export und Import eigener Presets.
+- **Befehlszeile:** VideoTools-cli.exe — `convert`, `audio`, `watch`, `probe`, `--jobs`.
 - **Updates:** direkt in der App, mit Fortsetzung und SHA-256-Prüfung.
 - **Oberfläche und Hilfe in 5 Sprachen:** Russisch, Englisch, Deutsch, Spanisch, Chinesisch.
 - **Extras:** Diagnose, Feedback-Formular in der App, Mini-Player.
@@ -211,7 +226,7 @@ Proprietary software. The source code is not published. See [LICENSE](LICENSE) f
 
 ### Installation
 
-1. Laden Sie `VideoTools-Setup-0.16.1.exe` von [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest) herunter.
+1. Laden Sie `VideoTools-Setup-0.17.0.exe` von [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest) herunter.
 2. Starten Sie den Installer und wählen Sie die Oberflächensprache.
 3. Fertig — die Verknüpfung erscheint im Startmenü (und auf dem Desktop, falls ausgewählt).
 
@@ -230,14 +245,14 @@ choco install videotools -y
 
 Der Installer ist nicht digital signiert; Windows SmartScreen kann warnen: klicken Sie auf **„Weitere Informationen“ → „Trotzdem ausführen“**.
 
-**Aktuelle Version:** 0.16.1
-**Größe des Installers:** 300 604 221 Bytes
-**SHA-256:** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
+**Aktuelle Version:** 0.17.0
+**Größe des Installers:** 301 238 207 Bytes
+**SHA-256:** `bee097673fd6f14da338e3921fc281807a90dee5bbd8a50b6237b70149516a5b`
 
 Hash in PowerShell prüfen:
 
 ```powershell
-Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
+Get-FileHash .\VideoTools-Setup-0.17.0.exe -Algorithm SHA256
 ```
 
 ### Feedback
@@ -274,6 +289,11 @@ Proprietäre Software. Der Quellcode wird nicht veröffentlicht. Bedingungen sie
 - **Fragmento de prueba:** 10 segundos del centro y una estimación del tamaño final.
 - **Informe del archivo:** informe ffprobe — contenedor, pistas, bitrates, fotogramas.
 - **Extracción de audio:** de vídeos y carpetas completas.
+- **Audio en el convertidor:** MP3, M4A, FLAC, OGG, Opus y WAV como salida habitual.
+- **HDR → SDR:** tone mapping para salidas SDR.
+- **Procesamiento por lotes:** vigilancia de carpetas con perfil por carpeta y eliminación del original tras el éxito, conversión paralela, informe CSV/JSON.
+- **Ajustes en JSON:** exportar e importar tus propios preajustes.
+- **Línea de comandos:** VideoTools-cli.exe — `convert`, `audio`, `watch`, `probe`, `--jobs`.
 - **Actualizaciones:** desde la propia aplicación, con reanudación y verificación SHA-256.
 - **Interfaz y ayuda en 5 idiomas:** ruso, inglés, alemán, español y chino.
 - **Extras:** diagnóstico, formulario de comentarios integrado, reproductor mini.
@@ -286,7 +306,7 @@ Proprietäre Software. Der Quellcode wird nicht veröffentlicht. Bedingungen sie
 
 ### Instalación
 
-1. Descarga `VideoTools-Setup-0.16.1.exe` desde [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
+1. Descarga `VideoTools-Setup-0.17.0.exe` desde [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest).
 2. Ejecuta el instalador y elige el idioma de la interfaz.
 3. Listo — el acceso directo aparece en el menú Inicio (y en el escritorio si lo marcas).
 
@@ -305,14 +325,14 @@ choco install videotools -y
 
 El instalador no está firmado digitalmente, así que Windows SmartScreen puede avisar: pulsa **«Más información» → «Ejecutar de todos modos»**.
 
-**Versión actual:** 0.16.1
-**Tamaño del instalador:** 300 604 221 bytes
-**SHA-256:** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
+**Versión actual:** 0.17.0
+**Tamaño del instalador:** 301 238 207 bytes
+**SHA-256:** `bee097673fd6f14da338e3921fc281807a90dee5bbd8a50b6237b70149516a5b`
 
 Comprobar el hash en PowerShell:
 
 ```powershell
-Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
+Get-FileHash .\VideoTools-Setup-0.17.0.exe -Algorithm SHA256
 ```
 
 ### Comentarios
@@ -349,6 +369,11 @@ Software propietario. El código fuente no se publica. Consulta [LICENSE](LICENS
 - **试转片段：** 从中间截取 10 秒，并估算最终大小。
 - **文件报告：** ffprobe 报告——容器、轨道、码率、帧。
 - **音频提取：** 可从视频或整个文件夹中提取音频。
+- **音频转换：** MP3、M4A、FLAC、OGG、Opus 和 WAV 可作为普通输出格式。
+- **HDR → SDR：** 为 SDR 输出提供色调映射。
+- **批处理：** 监视文件夹（每个文件夹独立配置，成功后删除源文件）、并行转换、CSV/JSON 报告。
+- **JSON 预设：** 导出和导入自定义预设。
+- **命令行：** VideoTools-cli.exe — `convert`、`audio`、`watch`、`probe`、`--jobs`。
 - **更新：** 程序内置更新，支持断点续传和 SHA-256 校验。
 - **界面与帮助支持 5 种语言：** 俄语、英语、德语、西班牙语、中文。
 - **其他：** 诊断工具、内置反馈表单、迷你播放器。
@@ -361,7 +386,7 @@ Software propietario. El código fuente no se publica. Consulta [LICENSE](LICENS
 
 ### 安装
 
-1. 从 [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest) 下载 `VideoTools-Setup-0.16.1.exe`。
+1. 从 [Releases](https://github.com/bolichik-hue/VideoTools/releases/latest) 下载 `VideoTools-Setup-0.17.0.exe`。
 2. 运行安装程序并选择界面语言。
 3. 完成——开始菜单会创建快捷方式（勾选后也会在桌面创建）。
 
@@ -380,14 +405,14 @@ choco install videotools -y
 
 安装程序没有数字签名，Windows SmartScreen 可能会提示：点击 **「更多信息」→「仍要运行」**。
 
-**当前版本：** 0.16.1
-**安装包大小：** 300 604 221 字节
-**SHA-256：** `461c94486da701dcd03ff1ba41edd72d37b317d47d87d9bbe52d05f5885c681f`
+**当前版本：** 0.17.0
+**安装包大小：** 301 238 207 字节
+**SHA-256：** `bee097673fd6f14da338e3921fc281807a90dee5bbd8a50b6237b70149516a5b`
 
 在 PowerShell 中校验：
 
 ```powershell
-Get-FileHash .\VideoTools-Setup-0.16.1.exe -Algorithm SHA256
+Get-FileHash .\VideoTools-Setup-0.17.0.exe -Algorithm SHA256
 ```
 
 ### 反馈
