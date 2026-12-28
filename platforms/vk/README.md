@@ -14,11 +14,13 @@
 - **Ссылки (блок сообщества):** добавлены 7 ссылок — Сайт и каталог, Дзен, Хабр, GitHub, Video Tools, Скачать Video Tools, Статья о Video Tools
 - **Обложка:** обновлена 21.12.2026 — современная версия с фоном от Nano Banana (`platforms/vk/cover_nano.jpg`, 1590×400): графит + жёлтый граффити-фон, белая наклейка с фирменным цветным логотипом, `BOLIK ONLINE`, «программы · статьи · мультфильмы», пилюля `bolik.online`
 - **Аватар:** обновлён 21.12.2026 — `platforms/vk/avatar_nano.png` (Nano Banana + цветной логотип), загружен через веб-интерфейс сообщества
-- **Закреплённый пост:** https://vk.com/wall-191694388_2 — закреплён
+- **Закреплённый пост:** https://vk.com/wall-191694388_7 — «Video Tools 0.17.0 уже доступна» (закреплён 28.12.2026; ранее — пост 0.16.1 `wall-191694388_5`)
 - **Участников:** 1
 - **Опубликовано:**
   - пост «Вышла Video Tools 0.15.0» — https://vk.com/wall-191694388_2 (18.12.2026)
-  - VK-статья — https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla (18.12.2026)
+  - VK-статья — https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla (18.12.2026; 28.12.2026 заменена на версию 0.17.0)
+  - пост «Video Tools 0.16.1 уже доступна» — https://vk.com/wall-191694388_5 (25.12.2026)
+  - пост «Video Tools 0.17.0 уже доступна» — https://vk.com/wall-191694388_7 (28.12.2026, закреплён)
 
 ## Целевое оформление
 
