@@ -90,6 +90,7 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 - Материалы: `platforms\vk\longread.md`, `platforms\vk\post.md`, `platforms\vk\README.md`.
 - **Пост-анонс 0.026:** https://vk.com/wall-191694388_14 (опубликован 29.12.2026 через CLI; 3 скриншота — theme-dark.png, theme-light.png, editor.png — добавлены через веб-интерфейс редактирования записи).
 - **Лонгрид 0.026:** https://vk.com/@bolik_online-audiozavod-0026-obnovlennyi-interfeis-i-proslushivanie-s-mes (29.12.2026, через веб-интерфейс, обложка — `article_audiozavod_vk_1280x720.png`). Статья 0.024 удалена.
+- **Правило обновления статьи (с 29.12.2026):** новые версии **не заменять статью целиком**, а дописывать в существующую статью отдельным блоком «Обновление X.Y.Z» / «Что нового в X.Y.Z» (сохранять комментарии, историю и обложку). Текущая базовая статья — 0.026; для следующего релиза в `longread.md` готовится раздел-дополнение.
 - Архив: пост 0.024 — https://vk.com/wall-191694388_11; пост 0.019 — https://vk.com/wall-191694388_6.
 - UTM:
   - статья: `https://bolik.online/audiozavod.php?utm_source=vk&utm_medium=article&utm_campaign=audiozavod`
@@ -102,6 +103,7 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 - Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178.
 - Материалы: `platforms\dzen\article.md`, `platforms\dzen\README.md`.
 - **Статья 0.026:** https://dzen.ru/a/azOjRhLaVicdCUbN (29.12.2026; текст с подзаголовками, без иллюстраций). Статья 0.024 (azKRl-yI0kJ_3gdy) удалена.
+- **Правило обновления статьи (с 29.12.2026):** новые версии **не заменять статью целиком**, а дописывать в существующую статью отдельным блоком «Обновление X.Y.Z» / «Что нового в X.Y.Z» (сохранять комментарии, историю и обложку). Текущая базовая статья — 0.026; для следующего релиза в `article.md` готовится раздел-дополнение.
 - UTM: `https://bolik.online/audiozavod.php?utm_source=zen&utm_medium=article&utm_campaign=audiozavod`.
 - Публикация — через Дзен-Студию (редактор Draft.js: заголовок и HTML-текст вставлены событиями paste; в «Черновиках» остались 2 старые записи — удалить вручную).
 
@@ -120,3 +122,4 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 - **28.12.2026** — обновление под 0.024: README, бриф, статьи, обложки, скриншоты тем, RELEASE_NOTES; релиз v0.024, пост VK wall-191694388_11 (3 скриншота), лонгрид VK и статья в Дзене 0.024 (старые 0.019 удалены).
 - **29.12.2026** — обновление под 0.026 (обновлённый интерфейс, прослушивание с места; 0.025): пересчитан бриф (`articles\analyst_brief.md`), обновлены `README.md` (5 языков), `platforms\vk\longread.md`, `platforms\vk\post.md`, `platforms\dzen\article.md`, обложки статей, `RELEASE_NOTES_0.026.md`; скриншоты заменены на новые (0.026, 12 шт.) и выгружены на сайт (`deploy.py --site-only` — `img/audiozavod`, `assets/img/audiozavod`). Факты 0.026: `AudioZavod-Setup-0.026.exe`, 503 678 896 байт, SHA-256 `62bd5db2…`; 128+13+5 тестов; манифест 10 версий (0.017–0.026).
 - **29.12.2026** — опубликовано (0.026): GitHub-релиз `v0.026` (установщик 503 678 896 байт); пост ВКонтакте https://vk.com/wall-191694388_14 (3 скриншота: theme-dark, theme-light, editor); лонгрид ВКонтакте https://vk.com/@bolik_online-audiozavod-0026-obnovlennyi-interfeis-i-proslushivanie-s-mes (с обложкой; старая статья 0.024 удалена); статья в Дзене https://dzen.ru/a/azOjRhLaVicdCUbN (старая 0.024 удалена).
+- **29.12.2026** — принято правило обновления статей: в VK и Дзене новые версии не заменять статью целиком, а дописывать в существующую статью блоком «Обновление X.Y.Z» / «Что нового в X.Y.Z» (сохранять комментарии, историю и обложку). Зафиксировано в `platforms\vk\README.md` и `platforms\dzen\README.md`; базовая статья для будущих дополнений — 0.026.

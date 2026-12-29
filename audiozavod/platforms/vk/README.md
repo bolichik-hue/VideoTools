@@ -8,13 +8,21 @@
 - Лонгрид (статья): `longread.md`
 - Короткий пост-анонс: `post.md`
 - Обложка статьи / картинка к посту: `../../platforms/templates/article_audiozavod_vk_1280x720.png` (или карточка программы `../../platforms/templates/program_audiozavod_1280x720.png`)
-- Скриншоты для вставки: `../../screenshots/editor.png`, `../../screenshots/ai.png`, `../../screenshots/transcript.png`, `../../screenshots/export.png`, `../../screenshots/inspector.png`, `../../screenshots/help.png`, `../../screenshots/updates.png`
+- Скриншоты для вставки: `../../screenshots/editor.png`, `../../screenshots/ai.png`, `../../screenshots/transcript.png`, `../../screenshots/inspector.png`, `../../screenshots/help.png`, `../../screenshots/toolbar.png`, `../../screenshots/theme-dark.png`, `../../screenshots/theme-light.png`
+
+## Правило обновления статьи
+
+- **Не заменять статью целиком** при выходе новой версии: дописывать в существующую статью отдельным блоком **«Обновление X.Y.Z» / «Что нового в X.Y.Z»** в конец (сохранять комментарии, историю и обложку статьи).
+- В `longread.md` для нового релиза готовить раздел-дополнение (например, `## Обновление 0.027`), который добавляется в конец уже опубликованной статьи в редакторе VK; полный текст статьи — только для первой публикации.
+- Пост-анонс версии — новый пост в сообществе (со скриншотами), старые посты остаются в истории.
+- Текущая (базовая) статья 0.026: https://vk.com/@bolik_online-audiozavod-0026-obnovlennyi-interfeis-i-proslushivanie-s-mes
+- История: статья 0.019 → заменена на 0.024 → заменена на 0.026 (до введения правила); статья 0.024 удалена.
 
 ## UTM-ссылки
 
 - Статья: https://bolik.online/audiozavod.php?utm_source=vk&utm_medium=article&utm_campaign=audiozavod
 - Пост: https://bolik.online/audiozavod.php?utm_source=vk&utm_medium=social&utm_campaign=audiozavod
-- Прямое скачивание (если нужно): https://bolik.online/Utilits/Audio_zavod/AudioZavod-0.019-win64.zip
+- Прямое скачивание (если нужно): https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.026.exe
 
 ## Публикация через CLI
 
@@ -22,15 +30,15 @@
 
 ```powershell
 node vk.mjs check
-node vk.mjs post "<текст поста>" --attach "<путь к картинке>"
+node vk.mjs post "<текст поста>"
 node vk.mjs wall --count 20
 ```
 
-Статья-лонгрид (VK-article) публикуется через веб-интерфейс сообщества: «Управление → Статьи → Создать», заголовок и текст из `longread.md`, обложка — `editor.png` или `program_audiozavod_1280x720.png`.
+Пост-анонс публикуется через CLI (`node vk.mjs post`), скриншоты добавляются через веб-интерфейс редактирования записи (ключ сообщества не умеет `photos.getWallUploadServer`). Статья-лонгрид (VK-article) публикуется и редактируется через веб-интерфейс сообщества («Управление → Статьи»); обложка — `article_audiozavod_vk_1280x720.png`.
 
 ## Хештеги
 
-`#AudioZavod #аудиоредактор #монтажзвука #подкаст #Windows #бесплатныепрограммы #bolikonline`
+`#AudioZavod #аудиоредактор #монтажзвука #подкасты #Windows #бесплатныепрограммы #bolikonline`
 
 ## Тон
 
