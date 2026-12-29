@@ -8,15 +8,15 @@
 - **Бренд / каталог:** Болик онлайн (Bolik online) — каталог проверенных программ для Windows: видео, аудио, графика, разработка, AI, утилиты и драйверы
 - **Сайт бренда:** https://bolik.online
 - **Название флагманского продукта:** Video Tools
-- **Версия:** 0.17.2 (29.12.2026)
+- **Версия:** 0.17.6 (29.12.2026)
 - **Автор / издатель:** Болеслав Байков (Bolik.inc), © 2026
 - **Платформа:** Windows 10/11 (64-бит)
 - **Лицензия:** проприетарная / freeware, исходный код не публикуется
 - **Сайт:** https://soft.bolik.online/index.php?slug=videotools
 - **GitHub:** https://github.com/bolichik-hue/VideoTools
 - **Скачать:** https://github.com/bolichik-hue/VideoTools/releases/latest
-- **Установщик:** `VideoTools-Setup-0.17.2.exe`, 301 435 267 байт
-- **SHA-256:** `8a0e896b557338ae35b91f922bcdcb475d499996446e2ee34ec1cb001debae5b`
+- **Установщик:** `VideoTools-Setup-0.17.6.exe`, 301 389 569 байт
+- **SHA-256:** `84cfb9b0a7abd3ae9ac085e5059f5dc5043b62e766738109991b2fa56cae167b`
 - **Скриншоты:** `screenshots/convert.png`, `screenshots/merge.png`, `screenshots/formats.png`, `screenshots/help_guide.png`, `screenshots/help_ffmpeg.png`, `screenshots/languages.png`, `screenshots/miniplayer.png`
 - **Raw-ссылки на скриншоты:**
   - https://raw.githubusercontent.com/bolichik-hue/VideoTools/main/screenshots/convert.png
@@ -31,16 +31,16 @@
 
 | Площадка | Аккаунт / ссылка | Статус | Следующий шаг |
 |---|---|---|---|
-| Сайт каталога (soft.bolik.online) | https://soft.bolik.online/index.php?slug=videotools | Работает: версия 0.17.2, описание возможностей обновлено на 5 языках | Проверить оформление страницы и будущую политику конфиденциальности |
-| GitHub — VideoTools | https://github.com/bolichik-hue/VideoTools | Готово: README, LICENSE, скриншоты, релиз v0.17.2 | Поддерживать при релизах |
-| GitHub — Releases | https://github.com/bolichik-hue/VideoTools/releases/latest | v0.17.2 опубликован 29.12.2026; установщик 301 435 267 байт, SHA-256 `8a0e896b…`; ранее v0.17.0 (301 238 207 байт) | — |
-| GitHub — Scoop bucket | https://github.com/bolichik-hue/scoop-bucket | Обновлён до 0.17.2 (29.12.2026); установка проверялась 17.12.2026 | — |
-| GitHub — Chocolatey-исходники | https://github.com/bolichik-hue/chocolatey-videotools | Обновлён до 0.17.2 (29.12.2026) | — |
-| winget | PR #509548: https://github.com/microsoft/winget-pkgs/pull/509548 | OPEN; PR обновлён до 0.17.2 (29.12.2026: манифесты 0.17.2, заголовок и описание PR обновлены), ждёт модератора | Проверить статус PR |
-| Chocolatey Community | https://community.chocolatey.org/packages/videotools/0.17.2 | Пакет `videotools 0.17.2` отправлен 29.12.2026 (`choco push` успешно), проходит автопроверку/модерацию; ранее опубликованы `0.17.0`, `0.16.1` и `0.15.0` | Проверить статус модерации |
-| ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Оформлено 21.12.2026: обложка и аватар Nano Banana с цветным логотипом, описание, кнопка «Открыть сайт»; закреплён пост про Video Tools 0.17.2 — https://vk.com/wall-191694388_12 (29.12.2026); 28.12.2026 в блок «Ссылки» добавлены отдельные ссылки на продукты AudioZavod и Дзен (всего 8) | Опубликовать анонс группы (`platforms/vk/announcement.md`); при желании — переставить ссылки по плану `platforms/vk/links_plan.md` |
-| ВКонтакте — статья | https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla | Заменена 29.12.2026 на версию 0.17.2: «Video Tools 0.17.2: конвертер и склейка видео для Windows — без рекламы и водяных знаков» (текст — `platforms/vk/longread.md`) | — |
-| Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Оформлено 21.12.2026; статья https://dzen.ru/a/ayUSdYc7thn0R0rz заменена 29.12.2026 на версию 0.17.2: «Video Tools 0.17.2: как я сделал конвертер и склейку видео для Windows — и что нового», 9 разделов, 7 скриншотов (convert, merge, formats, help_guide, help_ffmpeg, languages, miniplayer), обложка — convert.png | Новые статьи с обложками; обложки/баннера канала в Дзене нет |
+| Сайт каталога (soft.bolik.online) | https://soft.bolik.online/index.php?slug=videotools | Работает: версия 0.17.6 (установщик 301 389 569 байт, SHA-256 `84cfb9b0…`), скриншоты и описание обновлены на 5 языках | Проверить оформление страницы и будущую политику конфиденциальности |
+| GitHub — VideoTools | https://github.com/bolichik-hue/VideoTools | Готово: README, LICENSE, обновлённые скриншоты, релиз v0.17.6 | Поддерживать при релизах |
+| GitHub — Releases | https://github.com/bolichik-hue/VideoTools/releases/latest | v0.17.6 опубликован 29.12.2026; установщик 301 389 569 байт, SHA-256 `84cfb9b0…`; ранее v0.17.2 (301 435 267 байт) и v0.17.0 (301 238 207 байт) | — |
+| GitHub — Scoop bucket | https://github.com/bolichik-hue/scoop-bucket | Обновлён до 0.17.6 (29.12.2026); установка проверялась 17.12.2026 | — |
+| GitHub — Chocolatey-исходники | https://github.com/bolichik-hue/chocolatey-videotools | Обновлён до 0.17.6 (29.12.2026) | — |
+| winget | PR #509548: https://github.com/microsoft/winget-pkgs/pull/509548 | OPEN; PR обновлён до 0.17.6 (29.12.2026: манифесты 0.17.6, заголовок и описание PR обновлены), ждёт модератора | Проверить статус PR |
+| Chocolatey Community | https://community.chocolatey.org/packages/videotools/0.17.2 | Пакет `videotools 0.17.2` отправлен 29.12.2026 и проходит автопроверку/модерацию; `0.17.0` опубликован. Пакет `0.17.6` собран, но `choco push` вернул 403 Forbidden (вероятно, из-за уже идущей модерации 0.17.2) | Повторить `choco push 0.17.6` и проверить статус модерации |
+| ВКонтакте — сообщество | https://vk.com/bolik_online · id `-191694388` | Оформлено 21.12.2026: обложка и аватар Nano Banana с цветным логотипом, описание, кнопка «Открыть сайт»; закреплён пост про Video Tools 0.17.6 — https://vk.com/wall-191694388_13 (29.12.2026); 28.12.2026 в блок «Ссылки» добавлены отдельные ссылки на продукты AudioZavod и Дзен (всего 8) | Опубликовать анонс группы (`platforms/vk/announcement.md`); при желании — переставить ссылки по плану `platforms/vk/links_plan.md` |
+| ВКонтакте — статья | https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla | Заменена 29.12.2026 на версию 0.17.6: «Video Tools 0.17.6: конвертер и склейка видео для Windows — без рекламы и водяных знаков» (текст — `platforms/vk/longread.md`) | — |
+| Дзен (Яндекс) | Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178 | Оформлено 21.12.2026; статья https://dzen.ru/a/ayUSdYc7thn0R0rz заменена 29.12.2026 на версию 0.17.6: «Video Tools 0.17.6: как я сделал конвертер и склейку видео для Windows — и что нового», 9 разделов, 7 скриншотов (convert, merge, formats, help_guide, help_ffmpeg, languages, miniplayer), обложка — convert.png | Новые статьи с обложками; обложки/баннера канала в Дзене нет |
 | Habr | Аккаунт `bolichik` (read-only, 1 уровень) · https://habr.com/ru/sandbox/322148/ | Прозаическая версия (322148) отклонена 24.12.2026 по п.4 Правил: текст сгенерирован нейросетью. Ранее: 321074 отклонена 19.12.2026; 321644 отклонена 23.12.2026 по п.3 (списки). На Habr — пауза: нужен собственный авторский текст, AI допустим только для КДПВ и как небольшая добавка к большой авторской статье | Не публиковать сгенерированный текст повторно (риск ограничения аккаунта); при желании — писать самому |
 | AlternativeTo | https://alternativeto.net/ | Заявка отправлена 25.12.2026: «Video Tools by Bolik» (имя «Video Tools» уже занято) — Normal queue, ждёт модерации | Проверить статус в My submissions |
 | Softpedia | https://www.softpedia.com/ | Заявка отправлена 25.12.2026 через форму `user/submit.html`: сайт ответил «Submission successful!», продукт в очереди (до 30 дней) | Проверить статус/почту; при необходимости — priority-очередь |
@@ -77,8 +77,8 @@
 
 - Аккаунт: `bolichik-hue` (ID `370320820`, noreply: `370320820+bolichik-hue@users.noreply.github.com`)
 - Репозиторий: https://github.com/bolichik-hue/VideoTools
-- Релиз: https://github.com/bolichik-hue/VideoTools/releases/tag/v0.17.2
-- Прямая ссылка на установщик: https://github.com/bolichik-hue/VideoTools/releases/download/v0.17.2/VideoTools-Setup-0.17.2.exe
+- Релиз: https://github.com/bolichik-hue/VideoTools/releases/tag/v0.17.6
+- Прямая ссылка на установщик: https://github.com/bolichik-hue/VideoTools/releases/download/v0.17.6/VideoTools-Setup-0.17.6.exe
 - Issues: https://github.com/bolichik-hue/VideoTools/issues
 - Scoop bucket: https://github.com/bolichik-hue/scoop-bucket
   - `scoop bucket add bolik https://github.com/bolichik-hue/scoop-bucket`
@@ -92,15 +92,16 @@
 - Пост «Вышла Video Tools 0.15.0»: https://vk.com/wall-191694388_2 (18.12.2026, 3 скриншота, UTM)
 - Пост «Video Tools 0.16.1 уже доступна»: https://vk.com/wall-191694388_5 (25.12.2026, анонс 0.16.1, UTM)
 - Пост «Video Tools 0.17.0 уже доступна»: https://vk.com/wall-191694388_7 (28.12.2026, анонс 0.17.0, UTM)
-- Пост «Вышла версия 0.17.2 — свежее обновление бесплатного конвертера и склейки видео Video Tools для Windows»: https://vk.com/wall-191694388_12 (29.12.2026, анонс 0.17.2, UTM), **закреплён** (пост про 0.17.0 больше не закреплён)
-- VK-статья: https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla (обновлена 29.12.2026 до версии 0.17.2)
+- Пост «Вышла версия 0.17.2 — свежее обновление бесплатного конвертера и склейки видео Video Tools для Windows»: https://vk.com/wall-191694388_12 (29.12.2026, анонс 0.17.2, UTM)
+- Пост «Вышла версия 0.17.6 — обновление бесплатного конвертера и склейки видео Video Tools для Windows»: https://vk.com/wall-191694388_13 (29.12.2026, анонс 0.17.6, UTM), **закреплён** (пост про 0.17.2 больше не закреплён)
+- VK-статья: https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla (обновлена 29.12.2026 до версии 0.17.6)
 - VK ID автора: `bolichik@vk.com`
 - UTM-ссылки:
   - https://soft.bolik.online/index.php?slug=videotools&utm_source=vk&utm_medium=social&utm_campaign=videotools
   - https://github.com/bolichik-hue/VideoTools/releases/latest?utm_source=vk&utm_medium=social&utm_campaign=videotools
 - Оформление сообщества: `platforms/vk/README.md`
 - Лонгрид для публикации: `platforms/vk/longread.md`
-- Пост-анонс 0.17.2: `platforms/vk/post-0.17.2.md`
+- Пост-анонс 0.17.6: `platforms/vk/post-0.17.6.md`
 - Ассеты: `platforms/vk/cover.png`, `platforms/vk/avatar.png`
 - Исходный текст и варианты постов: `..\promo\07-vk.md`
 - CLI: `..\vk.bolik.online` (`node vk.mjs info`, `edit`, `cover`, `post`)
@@ -109,7 +110,7 @@
 
 - Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178
 - Создан через VK ID `bolichik@vk.com`
-- Статья: https://dzen.ru/a/ayUSdYc7thn0R0rz — «Video Tools 0.17.2: как я сделал конвертер и склейку видео для Windows — и что нового» (заменена 29.12.2026 на версию 0.17.2; 9 разделов, 7 скриншотов в тексте — convert, merge, formats, help_guide, help_ffmpeg, languages, miniplayer; обложка — convert.png; ранее — версии 0.17.0 от 28.12.2026 и от 24.12.2026)
+- Статья: https://dzen.ru/a/ayUSdYc7thn0R0rz — «Video Tools 0.17.6: как я сделал конвертер и склейку видео для Windows — и что нового» (заменена 29.12.2026 на версию 0.17.6; 9 разделов, 7 скриншотов в тексте — convert, merge, formats, help_guide, help_ffmpeg, languages, miniplayer; обложка — convert.png; ранее — версии 0.17.2, 0.17.0 и от 24.12.2026)
 - Статья «Video Tools 0.16.1: что нового»: https://dzen.ru/a/ay5Ta0TFqEiIkW00 (25.12.2026, анонс 0.16.1)
 - Оформление (21.12.2026): аватар Nano Banana; описание «Программы для Windows, статьи и мультфильмы от Bolik.online…»; сайт https://bolik.online и VK https://vk.com/bolik_online в «О канале»; подробности — `platforms/dzen/README.md`
 - Старый канал «Доброслов» на Яндекс ID `boleslav-baykov@yandex.ru` не затронут
@@ -133,7 +134,7 @@
 - **MajorGeeks** — заявка не отправлена: публичной формы «Submit Software» не найдено; нужен прямой контакт с редакцией; текст: `..\promo\03-softpedia-majorgeeks.md` (0.16.1)
 - **itch.io** — вход выполнен через Yandex Browser (аккаунт `bolichik-hue`), черновик проекта `Video Tools` открыт (`itch.io/game/edit/5750771`): заполнены название, URL `video-tools`, описание, классификация Tools, AI disclosure No, загружена обложка. Загрузка установщика и тестового файла падает с `net::ERR_CONNECTION_CLOSED` / Server error (0), после чего сайт тоже недоступен с той же ошибкой. Публикация не завершена; материалы: `..\promo\04-itchio.md` (0.16.1)
 - **Microsoft Store** — план MSIX-упаковки и чек-лист: `..\promo\05-microsoft-store-plan.md`
-- **Chocolatey** — пакет `videotools 0.17.2` отправлен 29.12.2026 в Chocolatey Community (`choco push videotools.0.17.2.nupkg` прошёл успешно; https://community.chocolatey.org/packages/videotools/0.17.2), проходит автопроверку/модерацию; ранее опубликованы `0.17.0`, `0.16.1` и `0.15.0`. Исходники в `..\promo\06-chocolatey` и https://github.com/bolichik-hue/chocolatey-videotools
+- **Chocolatey** — пакет `videotools 0.17.2` отправлен 29.12.2026 и проходит автопроверку/модерацию (https://community.chocolatey.org/packages/videotools/0.17.2); `0.17.0` опубликован. Пакет `videotools 0.17.6` собран (`choco pack`), но `choco push` вернул 403 Forbidden — повторить отправку позже. Исходники в `..\promo\06-chocolatey` и https://github.com/bolichik-hue/chocolatey-videotools
 
 ## Платформы только как пресеты
 
@@ -190,3 +191,6 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - **29.12.2026** — Дзен: статья https://dzen.ru/a/ayUSdYc7thn0R0rz заменена в Дзен-Студии на версию 0.17.2 «Video Tools 0.17.2: как я сделал конвертер и склейку видео для Windows — и что нового» (9 разделов H2, 7 скриншотов, обложка — convert.png).
 - **29.12.2026** — ВКонтакте: статья https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla заменена в редакторе VK на версию 0.17.2; опубликован и закреплён пост https://vk.com/wall-191694388_12 «Вышла версия 0.17.2…» (пост про 0.17.0 откреплён).
 - **29.12.2026** — Chocolatey Community: пакет `videotools 0.17.2` собран (`choco pack`) и отправлен (`choco push` успешно) — проходит автопроверку/модерацию.
+- **29.12.2026** — вышел 0.17.6 (29.12.2026, установщик `VideoTools-Setup-0.17.6.exe` 301 389 569 байт, SHA-256 `84cfb9b0…`): сайт обновлён до 0.17.6; GitHub-релиз v0.17.6 опубликован с установщиком; README и скриншоты (convert, formats, merge) обновлены; статьи и посты VK/Дзена переписаны под 0.17.6; Scoop bucket, chocolatey-videotools и winget PR #509548 переведены на 0.17.6.
+- **29.12.2026** — Дзен: статья https://dzen.ru/a/ayUSdYc7thn0R0rz заменена в Дзен-Студии на версию 0.17.6 «Video Tools 0.17.6: как я сделал конвертер и склейку видео для Windows — и что нового»; ВКонтакте: статья обновлена до 0.17.6, опубликован и закреплён пост https://vk.com/wall-191694388_13 (пост 0.17.2 откреплён).
+- **29.12.2026** — Chocolatey Community: пакет `videotools 0.17.6` собран (`choco pack`), но `choco push` вернул 403 Forbidden (0.17.2 ещё на модерации) — повторить отправку позже.
