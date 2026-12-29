@@ -19,7 +19,7 @@
 - **Участников:** 1
 - **Опубликовано:**
   - пост «Вышла Video Tools 0.15.0» — https://vk.com/wall-191694388_2 (18.12.2026)
-  - VK-статья — https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla (18.12.2026; 28.12.2026 заменена на версию 0.17.0; 29.12.2026 — на версии 0.17.2 и 0.17.6)
+  - VK-статья — https://vk.com/@bolik_online-video-tools-konverter-i-skleika-video-dlya-windows-bez-rekla (18.12.2026; 28.12.2026 заменена на версию 0.17.0; 29.12.2026 — на версии 0.17.2 и 0.17.6; затем переписана с упором на возможности и фишки)
   - пост «Video Tools 0.16.1 уже доступна» — https://vk.com/wall-191694388_5 (25.12.2026)
   - пост «Video Tools 0.17.0 уже доступна» — https://vk.com/wall-191694388_7 (28.12.2026)
   - пост «Вышла версия 0.17.2…» — https://vk.com/wall-191694388_12 (29.12.2026)
