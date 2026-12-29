@@ -67,7 +67,9 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 | `README.md` | README для GitHub-репозитория (5 языков, 9 скриншотов, установка, SHA-256) — обновлён под 0.026 |
 | `RELEASE_NOTES_0.026.md` | Заметки к релизу v0.026 |
 | `articles\analyst_brief.md` | Фактологический бриф (сверка 29.12.2026, версия 0.026) |
-| `articles\user_article.md` | Пользовательская статья (что умеет, преимущества, кому подойдёт; 0.026) — черновик для публикации |
+| `articles\user_article.md` | Пользовательская статья (что умеет, преимущества, кому подойдёт; 0.026) — опубликована 29.12.2026 в VK и Дзене |
+| `platforms\vk\user_article.md` | Пользовательская статья для ВКонтакте (UTM vk) — опубликована: https://vk.com/@bolik_online-audiozavod-besplatnyi-audioredaktor-s-ai-dlya-windows-chto-u |
+| `platforms\dzen\user_article.md` | Пользовательская статья для Дзена (UTM zen) — опубликована: https://dzen.ru/a/azPLYU4U412LTv12 |
 | `platforms\vk\longread.md` | Статья-лонгрид для ВКонтакте (0.026) |
 | `platforms\vk\post.md` | Короткий пост-анонс для ВКонтакте (0.026) |
 | `platforms\vk\README.md` | Заметки по публикации в VK, UTM, хештеги |
@@ -91,6 +93,7 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 - Материалы: `platforms\vk\longread.md`, `platforms\vk\post.md`, `platforms\vk\README.md`.
 - **Пост-анонс 0.026:** https://vk.com/wall-191694388_14 (опубликован 29.12.2026 через CLI; 3 скриншота — theme-dark.png, theme-light.png, editor.png — добавлены через веб-интерфейс редактирования записи).
 - **Лонгрид 0.026:** https://vk.com/@bolik_online-audiozavod-0026-obnovlennyi-interfeis-i-proslushivanie-s-mes (29.12.2026, через веб-интерфейс, обложка — `article_audiozavod_vk_1280x720.png`). Статья 0.024 удалена.
+- **Пользовательская статья (0.026):** https://vk.com/@bolik_online-audiozavod-besplatnyi-audioredaktor-s-ai-dlya-windows-chto-u (29.12.2026, обложка — `article_audiozavod_user_vk_1280x720.png`, текст `platforms\vk\user_article.md`).
 - **Правило обновления статьи (с 29.12.2026):** новые версии **не заменять статью целиком**, а дописывать в существующую статью отдельным блоком «Обновление X.Y.Z» / «Что нового в X.Y.Z» (сохранять комментарии, историю и обложку). Текущая базовая статья — 0.026; для следующего релиза в `longread.md` готовится раздел-дополнение.
 - Архив: пост 0.024 — https://vk.com/wall-191694388_11; пост 0.019 — https://vk.com/wall-191694388_6.
 - UTM:
@@ -104,6 +107,7 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 - Канал «Болик онлайн»: https://dzen.ru/id/6b251228e135cb44ad39f178.
 - Материалы: `platforms\dzen\article.md`, `platforms\dzen\README.md`.
 - **Статья 0.026:** https://dzen.ru/a/azOjRhLaVicdCUbN (29.12.2026; текст с подзаголовками, без иллюстраций). Статья 0.024 (azKRl-yI0kJ_3gdy) удалена.
+- **Пользовательская статья (0.026):** https://dzen.ru/a/azPLYU4U412LTv12 (29.12.2026; «AudioZavod: бесплатный аудиоредактор с AI для Windows — что умеет и кому подойдёт»; текст `platforms\dzen\user_article.md`).
 - **Правило обновления статьи (с 29.12.2026):** новые версии **не заменять статью целиком**, а дописывать в существующую статью отдельным блоком «Обновление X.Y.Z» / «Что нового в X.Y.Z» (сохранять комментарии, историю и обложку). Текущая базовая статья — 0.026; для следующего релиза в `article.md` готовится раздел-дополнение.
 - UTM: `https://bolik.online/audiozavod.php?utm_source=zen&utm_medium=article&utm_campaign=audiozavod`.
 - Публикация — через Дзен-Студию (редактор Draft.js: заголовок и HTML-текст вставлены событиями paste; в «Черновиках» остались 2 старые записи — удалить вручную).
@@ -159,3 +163,4 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 - **29.12.2026** — принято правило обновления статей: в VK и Дзене новые версии не заменять статью целиком, а дописывать в существующую статью блоком «Обновление X.Y.Z» / «Что нового в X.Y.Z» (сохранять комментарии, историю и обложку). Зафиксировано в `platforms\vk\README.md` и `platforms\dzen\README.md`; базовая статья для будущих дополнений — 0.026.
 - **29.12.2026** — записан порядок снятия статистики скачиваний (раздел «Как смотреть статистику скачиваний»): GitHub Releases API + traffic, счётчики сайта в БД `software` через SSH/`deploy.py`, оговорка про счётчик `download_count` и Метрику. Контрольный замер: GitHub — по 1 скачиванию на 0.026/0.024/0.019; сайт — 55 просмотров, 7 скачиваний.
 - **29.12.2026** — написана пользовательская статья `articles\user_article.md` (не техническая): «AudioZavod: бесплатный аудиоредактор с AI для Windows — что умеет и кому подойдёт» — кому пригодится, что умеет, преимущества, практика, честные ограничения, установка; 6 скриншотов, факты 0.026. Статус — черновик, не опубликована.
+- **29.12.2026** — пользовательская статья опубликована: ВКонтакте https://vk.com/@bolik_online-audiozavod-besplatnyi-audioredaktor-s-ai-dlya-windows-chto-u (с обложкой `article_audiozavod_user_vk_1280x720.png`), Дзен https://dzen.ru/a/azPLYU4U412LTv12. Тексты с UTM — `platforms\vk\user_article.md`, `platforms\dzen\user_article.md`.

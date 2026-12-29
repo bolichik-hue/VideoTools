@@ -1,6 +1,8 @@
 # AudioZavod: бесплатный аудиоредактор с AI для Windows — что умеет и кому подойдёт
 
-Статус: черновик для публикации (пользовательская статья, версия 0.026)
+Статус: опубликовано 29.12.2026 — VK: https://vk.com/@bolik_online-audiozavod-besplatnyi-audioredaktor-s-ai-dlya-windows-chto-u · Дзен: https://dzen.ru/a/azPLYU4U412LTv12 (пользовательская статья, версия 0.026)
+
+Платформенные копии с UTM: `platforms/vk/user_article.md`, `platforms/dzen/user_article.md`.
 
 Ссылки:
 - Сайт: https://bolik.online/audiozavod.php
