@@ -146,6 +146,23 @@ Discord, Telegram, VK, YouTube, «мессенджеры» упоминаютс�
 - Цель — не терять комментарии, историю публикации и накопленный текст; старые версии остаются в статье как история.
 - Полная замена статьи допустима только по отдельному явному указанию.
 
+## Как смотреть статистику скачиваний
+
+Проверенный порядок (29.12.2026):
+
+1. **GitHub Releases** — счётчики по активам:
+   ```powershell
+   gh api repos/bolichik-hue/VideoTools/releases --jq '.[] | "\(.tag_name) | \(.published_at) | " + ([.assets[] | "\(.name): \(.download_count)"] | join(", "))'
+   ```
+   Трафик за 14 дней (клоны в основном наши; не аудитория):
+   ```powershell
+   gh api repos/bolichik-hue/VideoTools/traffic/views --jq '"views=\(.count) uniques=\(.uniques)"'
+   gh api repos/bolichik-hue/VideoTools/traffic/clones --jq '"clones=\(.count) uniques=\(.uniques)"'
+   ```
+2. **Сайт bolik.online** — счётчики в БД (таблица `software`): `views_count`, `download_count` для `slug='videotools'` (поле `name`, колонки `title` нет). Запрос — по SSH к VPS Beget через `..\Audio_zavod\scripts\deploy.py` (`D.ssh_run(cfg, "php -r " + shlex.quote(php))`), PHP-код через `require "/var/www/bolik/bolik.online/config.php"; $pdo = db();` (см. готовый пример в `audiozavod\PLATFORMS.md`, раздел «Как смотреть статистику скачиваний»; в PowerShell использовать одинарную строку `@' '@`, чтобы не подменились `$pdo/$rows`).
+3. **Счётчик сайта:** `download_count` растёт только при клике по ссылке каталога `index.php?action=download&id=<id>`; прямые ссылки на `Utilits/...` идут мимо счётчика — реальные скачивания смотреть в логах nginx на VPS (`/var/log/nginx/access.log`).
+4. **Яндекс.Метрика** (счётчик на страницах сайта) — только в кабинете Метрики.
+
 ## Журнал изменений
 
 - **18.12.2026** — создан реестр; зафиксированы все площадки, ссылки и статусы из `..\promo`.

@@ -116,6 +116,39 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 - Ссылка на последний релиз: https://github.com/bolichik-hue/AudioZavod/releases/latest .
 - Social preview и описание репозитория можно оформить в настройках (не задавались).
 
+## Как смотреть статистику скачиваний
+
+Проверенный порядок (29.12.2026) — так и делать в следующий раз:
+
+1. **GitHub Releases** — счётчик скачиваний по каждому активу:
+   ```powershell
+   gh api repos/bolichik-hue/AudioZavod/releases --jq '.[] | "\(.tag_name) | \(.published_at) | " + ([.assets[] | "\(.name): \(.download_count)"] | join(", "))'
+   ```
+   Пример на 29.12.2026: `v0.026` — 1, `v0.024` — 1, `v0.019` — 1. Трафик за 14 дней (клоны в основном наши — обновление репозитория, не аудитория):
+   ```powershell
+   gh api repos/bolichik-hue/AudioZavod/traffic/views --jq '"views=\(.count) uniques=\(.uniques)"'
+   gh api repos/bolichik-hue/AudioZavod/traffic/clones --jq '"clones=\(.count) uniques=\(.uniques)"'
+   ```
+
+2. **Сайт bolik.online** — счётчики в БД (таблица `software`): `views_count`, `download_count` для `slug='audiozavod'` (плюс `version`, `updated_at`). Доступ по SSH к VPS Beget (хост/ключ — в `Audio_zavod\deploy.env`), запрос через `scripts\deploy.py`:
+   ```powershell
+   # из папки Audio_zavod; здесь строка @' '@ — ОДИНАРНАЯ, чтобы PowerShell не съел $pdo/$rows!
+   python -c @'
+   import sys, shlex
+   sys.path.insert(0, r"D:\Документы\DeepChat\Audio_zavod\scripts")
+   import deploy as D
+   cfg = D.load_env(D.ENV_FILE)
+   php = """require "/var/www/bolik/bolik.online/config.php"; $pdo = db(); $rows = $pdo->query("SELECT id, slug, name, version, views_count, download_count, updated_at FROM software ORDER BY id")->fetchAll(PDO::FETCH_ASSOC); echo json_encode($rows, JSON_UNESCAPED_UNICODE);"""
+   res = D.ssh_run(cfg, "php -r " + shlex.quote(php), check=False)
+   print(res.stdout.strip())
+   '@
+   ```
+   Колонки `title` в `software` нет — поле называется `name`. Пример на 29.12.2026: AudioZavod — просмотров 55, скачиваний 7 (запись обновлялась 18.12.2026; `version` в БД устарело — `0.009`). Похожие записи: `videotools`, `heic2jpeg`, `printutil`, `videoeditor`.
+
+3. **Важно про счётчик сайта:** `download_count` увеличивается только в `index.php?action=download&id=5` (ссылка из каталога). Прямая кнопка «Скачать» на `audiozavod.php` ведёт на `Utilits/Audio_zavod/<файл>` напрямую — мимо счётчика. Поэтому реальных скачиваний с сайта может быть больше; точные цифры — в логах nginx на VPS (`/var/log/nginx/access.log`, фильтр `AudioZavod-Setup`).
+
+4. **Яндекс.Метрика** (счётчик № 115283958 на странице) — данные только в кабинете Метрики, из кода не читаются.
+
 ## Журнал изменений
 
 - **28.12.2026** — создан пакет публикации AudioZavod (0.019): README (5 языков), PLATFORMS, бриф, статьи VK/Дзен, скриншоты, карточки; опубликованы GitHub-репозиторий и релиз v0.019, пост и лонгрид VK, статья в Дзене.
@@ -123,3 +156,4 @@ python platforms\make_content.py program --title "AudioZavod" --icon audiozavod\
 - **29.12.2026** — обновление под 0.026 (обновлённый интерфейс, прослушивание с места; 0.025): пересчитан бриф (`articles\analyst_brief.md`), обновлены `README.md` (5 языков), `platforms\vk\longread.md`, `platforms\vk\post.md`, `platforms\dzen\article.md`, обложки статей, `RELEASE_NOTES_0.026.md`; скриншоты заменены на новые (0.026, 12 шт.) и выгружены на сайт (`deploy.py --site-only` — `img/audiozavod`, `assets/img/audiozavod`). Факты 0.026: `AudioZavod-Setup-0.026.exe`, 503 678 896 байт, SHA-256 `62bd5db2…`; 128+13+5 тестов; манифест 10 версий (0.017–0.026).
 - **29.12.2026** — опубликовано (0.026): GitHub-релиз `v0.026` (установщик 503 678 896 байт); пост ВКонтакте https://vk.com/wall-191694388_14 (3 скриншота: theme-dark, theme-light, editor); лонгрид ВКонтакте https://vk.com/@bolik_online-audiozavod-0026-obnovlennyi-interfeis-i-proslushivanie-s-mes (с обложкой; старая статья 0.024 удалена); статья в Дзене https://dzen.ru/a/azOjRhLaVicdCUbN (старая 0.024 удалена).
 - **29.12.2026** — принято правило обновления статей: в VK и Дзене новые версии не заменять статью целиком, а дописывать в существующую статью блоком «Обновление X.Y.Z» / «Что нового в X.Y.Z» (сохранять комментарии, историю и обложку). Зафиксировано в `platforms\vk\README.md` и `platforms\dzen\README.md`; базовая статья для будущих дополнений — 0.026.
+- **29.12.2026** — записан порядок снятия статистики скачиваний (раздел «Как смотреть статистику скачиваний»): GitHub Releases API + traffic, счётчики сайта в БД `software` через SSH/`deploy.py`, оговорка про счётчик `download_count` и Метрику. Контрольный замер: GitHub — по 1 скачиванию на 0.026/0.024/0.019; сайт — 55 просмотров, 7 скачиваний.
