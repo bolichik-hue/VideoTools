@@ -33,6 +33,8 @@
 ![Светлая тема](screenshots/theme-light.png)
 *Светлая тема интерфейса · Light theme · Helles Design · Tema claro · 浅色主题*
 
+*Скриншоты обновлены под интерфейс 0.026 · Screenshots updated for the 0.026 UI · Screenshots auf den Stand der 0.026-Oberfläche aktualisiert · Capturas actualizadas para la interfaz 0.026 · 截图已更新为 0.026 界面*
+
 ---
 
 <a id="ru"></a>
@@ -40,7 +42,7 @@
 
 **AudioZavod** — бесплатный локальный аудиоредактор с AI для Windows: неразрушающий многодорожечный монтаж, 11 встроенных эффектов, VST3- и VST2-плагины, автоматизация, запись с микрофона и AI-модули — транскрипция Whisper, удаление пауз, шумоподавление, разделение на стемы, анализ микса и озвучка. Вся обработка идёт на вашем компьютере: файлы никуда не загружаются.
 
-**Скачать:** [страница на сайте](https://bolik.online/audiozavod.php) · [установщик 0.024](https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.024.exe) · [манифест версий](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
+**Скачать:** [страница на сайте](https://bolik.online/audiozavod.php) · [установщик 0.026](https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.026.exe) · [манифест версий](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
 
 ### Возможности
 
@@ -54,15 +56,17 @@
 - **Запись с микрофона:** с прослушиванием остальных дорожек и калибровкой смещения.
 - **Экспорт:** WAV, MP3, FLAC, OGG; нормализация по пику или по громкости LUFS (BS.1770-4); каждая дорожка отдельным файлом (ZIP); метаданные ID3/Vorbis и RIFF INFO, главы из меток, обложка для MP3/FLAC/WAV.
 - **Точное превью:** при включённых VST-плагинах или автоматизации эффектов микс рендерится на сервере и звучит так же, как в экспорте.
+- **Прослушивание с места (0.025):** клик по дорожке ставит курсор, Space играет с курсора или выделения, инструмент «▶ С места» (P), перемотка кликом и автопрокрутка за курсором.
 - **Спектрограмма** на клипах таймлайна.
 - **Пакетная обработка:** очередь файлов — удаление пауз, LUFS-нормализация, конвертация, результат одним ZIP.
 - **Шаблоны и пресеты:** проекты «Подкаст», «YouTube», «Стриминг»; пресеты экспорта.
 - **Аккаунт и облако:** вход через bolik.online (device flow), синхронизация JSON проекта и медиафайлов.
 - **Нативный вывод:** WASAPI exclusive / ASIO через sounddevice (PortAudio).
 - **Командная строка:** `scripts/az_cli.py` — `process`, `trim`, `batch`, `midi`, `markers`.
-- **Установщик Windows:** `AudioZavod-Setup-0.024.exe` ставится в `%LOCALAPPDATA%\Programs\AudioZavod` без прав администратора; ffmpeg входит в комплект (`bin/ffmpeg.exe`) — ничего доустанавливать не нужно.
+- **Установщик Windows:** `AudioZavod-Setup-0.026.exe` ставится в `%LOCALAPPDATA%\Programs\AudioZavod` без прав администратора; ffmpeg входит в комплект (`bin/ffmpeg.exe`) — ничего доустанавливать не нужно.
 - **Цифровая подпись:** установщик и exe подписаны Authenticode (самоподписанный сертификат `Bolik.inc`).
-- **Тёмная и светлая темы:** переключение кнопкой ☀/☾ в шапке, выбор сохраняется.
+- **Тёмная, светлая и «как в системе» темы:** переключение кнопкой ☀/☾ в шапке, выбор сохраняется.
+- **Обновлённый интерфейс (0.026):** разгруженный тулбар с меню «⋯ Ещё» и едиными SVG-иконками, палитра эффектов с поиском, настройки интерфейса (тема «как в системе», плотность, акцентный цвет, ширина и видимость инспектора, скрытие панелей по Tab), онбординг при первом запуске, быстрые кнопки на клипах и компактные дорожки 64 px.
 - **Обновления:** прямо из программы — скачивается установщик, тихое автообновление с перезапуском и откат на старую версию, с проверкой SHA-256.
 - **Полная локализация на 5 языках:** весь интерфейс, сообщения, подсказки, встроенная справка и Canvas — русский, English, Deutsch, Español, 中文.
 - **Онлайн-конвертер** на странице программы: работает в браузере, файл не уходит на сервер.
@@ -72,23 +76,23 @@
 - Windows 10/11 (64-бит).
 - WebView2 Runtime (входит в состав Microsoft Edge).
 - `ffmpeg` входит в комплект (`bin/ffmpeg.exe`) — устанавливать отдельно не нужно (только при запуске из исходников потребуется ffmpeg в PATH).
-- Около 1 ГБ свободного места на диске (установщик — 503,9 МБ).
+- Около 1 ГБ свободного места на диске (установщик — 503,7 МБ).
 - Интернет нужен для обновлений, аккаунта и облачной синхронизации; AI-модели, плагины, ffmpeg и интерфейс уже внутри установщика — монтаж и AI-модули работают офлайн.
 
 ### Установка
 
-1. Скачайте установщик `AudioZavod-Setup-0.024.exe` со страницы [bolik.online/audiozavod.php](https://bolik.online/audiozavod.php) (или по прямой ссылке).
+1. Скачайте установщик `AudioZavod-Setup-0.026.exe` со страницы [bolik.online/audiozavod.php](https://bolik.online/audiozavod.php) (или по прямой ссылке).
 2. Запустите установщик — программа поставится в `%LOCALAPPDATA%\Programs\AudioZavod` без прав администратора и создаст ярлыки в меню «Пуск» (и, по желанию, на рабочем столе). Установщик на пяти языках, при удалении предлагает удалить пользовательские данные.
 3. ffmpeg уже входит в комплект — устанавливать его отдельно не нужно.
 
-**Текущая версия:** 0.024 (28.12.2026)
-**Размер установщика:** 503 895 008 байт (~503,9 МБ)
-**SHA-256:** `1607dea41369e9208152e0e777baf618112710c954609e0ce7f8edddf9aa24b5`
+**Текущая версия:** 0.026 (29.12.2026)
+**Размер установщика:** 503 678 896 байт (~503,7 МБ)
+**SHA-256:** `62bd5db2beec9cf5a7135b888d02a6b47784bddcb66302eba8a92c0eac6401fe`
 
 Проверить хеш в PowerShell:
 
 ```powershell
-Get-FileHash .\AudioZavod-Setup-0.024.exe -Algorithm SHA256
+Get-FileHash .\AudioZavod-Setup-0.026.exe -Algorithm SHA256
 ```
 
 ### Обратная связь
@@ -111,7 +115,7 @@ Get-FileHash .\AudioZavod-Setup-0.024.exe -Algorithm SHA256
 
 **AudioZavod** is a free local audio editor with AI for Windows: non-destructive multi-track editing, 11 built-in effects, VST3 and VST2 plugins, automation, microphone recording and AI modules — Whisper transcription, silence removal, noise reduction, stem separation, mix analysis and voice-over. All processing happens on your computer: your files are never uploaded anywhere.
 
-**Download:** [website page](https://bolik.online/audiozavod.php) · [0.024 installer](https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.024.exe) · [version manifest](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
+**Download:** [website page](https://bolik.online/audiozavod.php) · [0.026 installer](https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.026.exe) · [version manifest](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
 
 ### Features
 
@@ -125,15 +129,17 @@ Get-FileHash .\AudioZavod-Setup-0.024.exe -Algorithm SHA256
 - **Microphone recording:** with playback of other tracks and recording offset calibration.
 - **Export:** WAV, MP3, FLAC, OGG; peak or LUFS loudness normalisation (BS.1770-4); each track as a separate file (ZIP); ID3/Vorbis tags and RIFF INFO, chapters from markers, cover art for MP3/FLAC/WAV.
 - **Exact preview:** when enabled VST plugins or effect automation are present, the mix is rendered on the server and sounds exactly like the export.
+- **Playback from cursor (0.025):** click a track to place the cursor, Space plays from the cursor or selection, the "▶ From cursor" tool (P), click-to-seek and auto-scroll.
 - **Spectrogram** on timeline clips.
 - **Batch processing:** file queue — silence removal, LUFS normalisation, conversion, results in one ZIP.
 - **Templates and presets:** "Podcast", "YouTube", "Streaming" project templates; export presets.
 - **Account and cloud:** sign-in via bolik.online (device flow), project JSON and media sync.
 - **Native output:** WASAPI exclusive / ASIO via sounddevice (PortAudio).
 - **Command line:** `scripts/az_cli.py` — `process`, `trim`, `batch`, `midi`, `markers`.
-- **Windows installer:** `AudioZavod-Setup-0.024.exe` installs to `%LOCALAPPDATA%\Programs\AudioZavod` without administrator rights; ffmpeg is bundled (`bin/ffmpeg.exe`) — nothing extra to install.
+- **Windows installer:** `AudioZavod-Setup-0.026.exe` installs to `%LOCALAPPDATA%\Programs\AudioZavod` without administrator rights; ffmpeg is bundled (`bin/ffmpeg.exe`) — nothing extra to install.
 - **Code signing:** the installer and exe are signed with Authenticode (self-signed certificate `Bolik.inc`).
-- **Dark and light themes:** switch with the ☀/☾ button in the header; the choice is saved.
+- **Dark, light and system themes:** switch with the ☀/☾ button in the header; the choice is saved.
+- **Updated interface (0.026):** a decluttered toolbar with an "⋯ More" menu and unified SVG icons, a searchable effects palette, interface settings (system theme, density, accent colour, inspector width and visibility, Tab to hide panels), first-run onboarding, quick clip actions and compact 64 px tracks.
 - **Updates:** built into the app — it downloads the installer, silent auto-update with restart and rollback to an older version, with SHA-256 verification.
 - **Full localization in 5 languages:** the entire interface, messages, tooltips, built-in help and Canvas — Russian, English, German, Spanish, Chinese.
 - **Online converter** on the program page: runs in the browser, the file is never uploaded to a server.
@@ -143,23 +149,23 @@ Get-FileHash .\AudioZavod-Setup-0.024.exe -Algorithm SHA256
 - Windows 10/11 (64-bit).
 - WebView2 Runtime (included with Microsoft Edge).
 - ffmpeg is bundled (`bin/ffmpeg.exe`) — no separate install needed (only running from source requires ffmpeg in PATH).
-- About 1 GB of free disk space (the installer is 503.9 MB).
+- About 1 GB of free disk space (the installer is 503.7 MB).
 - Internet is needed for updates, account and cloud sync; AI models, plugins, ffmpeg and the interface are inside the installer — editing and AI modules work offline.
 
 ### Installation
 
-1. Download the `AudioZavod-Setup-0.024.exe` installer from [bolik.online/audiozavod.php](https://bolik.online/audiozavod.php) (or via the direct link).
+1. Download the `AudioZavod-Setup-0.026.exe` installer from [bolik.online/audiozavod.php](https://bolik.online/audiozavod.php) (or via the direct link).
 2. Run the installer — the program installs to `%LOCALAPPDATA%\Programs\AudioZavod` without administrator rights and creates Start menu shortcuts (and optionally a desktop shortcut). The installer is available in five languages; on uninstall it offers to remove user data.
 3. ffmpeg is already bundled — no separate installation required.
 
-**Current version:** 0.024 (28.12.2026)
-**Installer size:** 503,895,008 bytes (~503.9 MB)
-**SHA-256:** `1607dea41369e9208152e0e777baf618112710c954609e0ce7f8edddf9aa24b5`
+**Current version:** 0.026 (29.12.2026)
+**Installer size:** 503,678,896 bytes (~503.7 MB)
+**SHA-256:** `62bd5db2beec9cf5a7135b888d02a6b47784bddcb66302eba8a92c0eac6401fe`
 
 Verify the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\AudioZavod-Setup-0.024.exe -Algorithm SHA256
+Get-FileHash .\AudioZavod-Setup-0.026.exe -Algorithm SHA256
 ```
 
 ### Feedback
@@ -182,7 +188,7 @@ Free software for Windows (freeware). The source code is not published separatel
 
 **AudioZavod** ist ein kostenloser lokaler Audio-Editor mit KI für Windows: zerstörungsfreier Mehrspur-Schnitt, 11 integrierte Effekte, VST3- und VST2-Plugins, Automation, Mikrofonaufnahme und KI-Module — Whisper-Transkription, Pausen entfernen, Rauschunterdrückung, Stem-Trennung, Mix-Analyse und Sprachausgabe. Die gesamte Verarbeitung erfolgt auf Ihrem Computer: Dateien werden nirgendwohin hochgeladen.
 
-**Herunterladen:** [Seite auf der Website](https://bolik.online/audiozavod.php) · [Installationsprogramm 0.024](https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.024.exe) · [Versionsmanifest](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
+**Herunterladen:** [Seite auf der Website](https://bolik.online/audiozavod.php) · [Installationsprogramm 0.026](https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.026.exe) · [Versionsmanifest](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
 
 ### Funktionen
 
@@ -196,15 +202,17 @@ Free software for Windows (freeware). The source code is not published separatel
 - **Mikrofonaufnahme:** mit Wiedergabe der übrigen Spuren und Kalibrierung des Aufnahmeversatzes.
 - **Export:** WAV, MP3, FLAC, OGG; Normalisierung nach Spitzenwert oder LUFS (BS.1770-4); jede Spur als eigene Datei (ZIP); ID3/Vorbis-Tags und RIFF INFO, Kapitel aus Markern, Cover für MP3/FLAC/WAV.
 - **Exakte Vorschau:** bei aktiven VST-Plugins oder Effekt-Automation wird der Mix auf dem Server gerendert und klingt wie der Export.
+- **Wiedergabe ab Cursor (0.025):** Klick auf eine Spur setzt den Cursor, Space spielt ab Cursor oder Auswahl, Werkzeug „▶ Ab Position“ (P), Umschalten per Klick und Auto-Scroll.
 - **Spektrogramm** auf den Clips der Zeitleiste.
 - **Stapelverarbeitung:** Datei-Warteschlange — Pausen entfernen, LUFS-Normalisierung, Konvertierung, Ergebnis als ZIP.
 - **Vorlagen und Presets:** Projektvorlagen „Podcast“, „YouTube“, „Streaming“; Export-Presets.
 - **Konto und Cloud:** Anmeldung über bolik.online (Device Flow), Synchronisation von Projekt-JSON und Mediendateien.
 - **Native Ausgabe:** WASAPI exclusive / ASIO über sounddevice (PortAudio).
 - **Befehlszeile:** `scripts/az_cli.py` — `process`, `trim`, `batch`, `midi`, `markers`.
-- **Windows-Installer:** `AudioZavod-Setup-0.024.exe` installiert nach `%LOCALAPPDATA%\Programs\AudioZavod` ohne Administratorrechte; ffmpeg liegt bei (`bin/ffmpeg.exe`) — nichts weiter zu installieren.
+- **Windows-Installer:** `AudioZavod-Setup-0.026.exe` installiert nach `%LOCALAPPDATA%\Programs\AudioZavod` ohne Administratorrechte; ffmpeg liegt bei (`bin/ffmpeg.exe`) — nichts weiter zu installieren.
 - **Digitale Signatur:** Installer und exe sind mit Authenticode signiert (selbstsigniertes Zertifikat `Bolik.inc`).
-- **Dunkles und helles Design:** Umschalten per ☀/☾-Schaltfläche in der Kopfzeile; die Wahl wird gespeichert.
+- **Dunkles, helles und System-Design:** Umschalten per ☀/☾-Schaltfläche in der Kopfzeile; die Wahl wird gespeichert.
+- **Überarbeitete Oberfläche (0.026):** aufgeräumte Symbolleiste mit „⋯ Mehr“-Menü und einheitlichen SVG-Icons, Effekt-Palette mit Suche, Oberflächen-Einstellungen (System-Design, Dichte, Akzentfarbe, Breite und Sichtbarkeit des Inspektors, Panels per Tab ausblenden), Onboarding beim ersten Start, Schnellaktionen auf Clips und kompakte 64-px-Spuren.
 - **Updates:** direkt in der App — der Installer wird heruntergeladen, stille Auto-Aktualisierung mit Neustart und Rollback auf eine ältere Version, mit SHA-256-Prüfung.
 - **Vollständige Lokalisierung in 5 Sprachen:** gesamte Oberfläche, Meldungen, Tooltips, integrierte Hilfe und Canvas — Russisch, Englisch, Deutsch, Spanisch, Chinesisch.
 - **Online-Konverter** auf der Programmseite: läuft im Browser, die Datei wird nicht auf einen Server hochgeladen.
@@ -214,23 +222,23 @@ Free software for Windows (freeware). The source code is not published separatel
 - Windows 10/11 (64 Bit).
 - WebView2 Runtime (im Lieferumfang von Microsoft Edge).
 - ffmpeg liegt bei (`bin/ffmpeg.exe`) — keine separate Installation nötig (nur beim Start aus dem Quellcode wird ffmpeg in PATH benötigt).
-- Etwa 1 GB freier Speicherplatz (der Installer ist 503,9 MB groß).
+- Etwa 1 GB freier Speicherplatz (der Installer ist 503,7 MB groß).
 - Internet wird für Updates, Konto und Cloud-Synchronisation benötigt; KI-Modelle, Plugins, ffmpeg und Oberfläche sind bereits im Installer enthalten — Schnitt und KI-Module funktionieren offline.
 
 ### Installation
 
-1. Laden Sie den Installer `AudioZavod-Setup-0.024.exe` von [bolik.online/audiozavod.php](https://bolik.online/audiozavod.php) herunter (oder über den Direktlink).
+1. Laden Sie den Installer `AudioZavod-Setup-0.026.exe` von [bolik.online/audiozavod.php](https://bolik.online/audiozavod.php) herunter (oder über den Direktlink).
 2. Starten Sie den Installer — das Programm wird ohne Administratorrechte nach `%LOCALAPPDATA%\Programs\AudioZavod` installiert und legt Verknüpfungen im Startmenü an (optional auf dem Desktop). Der Installer ist in fünf Sprachen verfügbar; bei der Deinstallation bietet er an, Benutzerdaten zu entfernen.
 3. ffmpeg ist bereits enthalten — keine separate Installation erforderlich.
 
-**Aktuelle Version:** 0.024 (28.12.2026)
-**Größe des Installers:** 503 895 008 Bytes (~503,9 MB)
-**SHA-256:** `1607dea41369e9208152e0e777baf618112710c954609e0ce7f8edddf9aa24b5`
+**Aktuelle Version:** 0.026 (29.12.2026)
+**Größe des Installers:** 503 678 896 Bytes (~503,7 MB)
+**SHA-256:** `62bd5db2beec9cf5a7135b888d02a6b47784bddcb66302eba8a92c0eac6401fe`
 
 Hash in PowerShell prüfen:
 
 ```powershell
-Get-FileHash .\AudioZavod-Setup-0.024.exe -Algorithm SHA256
+Get-FileHash .\AudioZavod-Setup-0.026.exe -Algorithm SHA256
 ```
 
 ### Feedback
@@ -253,7 +261,7 @@ Kostenlose Software für Windows (Freeware). Der Quellcode wird nicht separat ve
 
 **AudioZavod** es un editor de audio local y gratuito con IA para Windows: edición multipista no destructiva, 11 efectos integrados, plugins VST3 y VST2, automatización, grabación con micrófono y módulos de IA — transcripción con Whisper, eliminación de silencios, reducción de ruido, separación de stems, análisis de mezcla y locución. Todo el procesamiento ocurre en tu ordenador: los archivos nunca se suben a ningún sitio.
 
-**Descargar:** [página en el sitio](https://bolik.online/audiozavod.php) · [instalador 0.024](https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.024.exe) · [manifiesto de versiones](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
+**Descargar:** [página en el sitio](https://bolik.online/audiozavod.php) · [instalador 0.026](https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.026.exe) · [manifiesto de versiones](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
 
 ### Funciones
 
@@ -267,15 +275,17 @@ Kostenlose Software für Windows (Freeware). Der Quellcode wird nicht separat ve
 - **Grabación con micrófono:** con reproducción de las demás pistas y calibración del desfase de grabación.
 - **Exportación:** WAV, MP3, FLAC, OGG; normalización por pico o por LUFS (BS.1770-4); cada pista en un archivo aparte (ZIP); etiquetas ID3/Vorbis y RIFF INFO, capítulos a partir de marcadores, carátula para MP3/FLAC/WAV.
 - **Vista previa exacta:** con plugins VST activos o automatización de efectos, la mezcla se renderiza en el servidor y suena igual que la exportación.
+- **Reproducción desde el cursor (0.025):** clic en una pista para colocar el cursor, Espacio reproduce desde el cursor o la selección, herramienta «▶ Desde el cursor» (P), salto con clic y auto-scroll.
 - **Espectrograma** en los clips de la línea de tiempo.
 - **Procesamiento por lotes:** cola de archivos — eliminación de silencios, normalización LUFS, conversión, resultado en un ZIP.
 - **Plantillas y preajustes:** plantillas de proyecto «Podcast», «YouTube», «Streaming»; preajustes de exportación.
 - **Cuenta y nube:** inicio de sesión mediante bolik.online (device flow), sincronización del JSON del proyecto y de los medios.
 - **Salida nativa:** WASAPI exclusive / ASIO mediante sounddevice (PortAudio).
 - **Línea de comandos:** `scripts/az_cli.py` — `process`, `trim`, `batch`, `midi`, `markers`.
-- **Instalador de Windows:** `AudioZavod-Setup-0.024.exe` se instala en `%LOCALAPPDATA%\Programs\AudioZavod` sin permisos de administrador; ffmpeg viene incluido (`bin/ffmpeg.exe`) — no hay que instalar nada más.
+- **Instalador de Windows:** `AudioZavod-Setup-0.026.exe` se instala en `%LOCALAPPDATA%\Programs\AudioZavod` sin permisos de administrador; ffmpeg viene incluido (`bin/ffmpeg.exe`) — no hay que instalar nada más.
 - **Firma digital:** el instalador y el exe están firmados con Authenticode (certificado autofirmado `Bolik.inc`).
-- **Temas oscuro y claro:** se cambian con el botón ☀/☾ de la cabecera; la elección se guarda.
+- **Temas oscuro, claro y del sistema:** se cambian con el botón ☀/☾ de la cabecera; la elección se guarda.
+- **Interfaz renovada (0.026):** barra de herramientas despejada con menú «⋯ Más» e iconos SVG unificados, paleta de efectos con búsqueda, ajustes de interfaz (tema del sistema, densidad, color de acento, ancho y visibilidad del inspector, ocultar paneles con Tab), onboarding en el primer inicio, acciones rápidas en clips y pistas compactas de 64 px.
 - **Actualizaciones:** desde la propia aplicación se descarga el instalador; actualización automática silenciosa con reinicio y vuelta atrás de versión, con verificación SHA-256.
 - **Localización completa en 5 idiomas:** toda la interfaz, mensajes, sugerencias, ayuda integrada y Canvas — ruso, inglés, alemán, español y chino.
 - **Convertidor en línea** en la página del programa: funciona en el navegador, el archivo no se sube a ningún servidor.
@@ -285,23 +295,23 @@ Kostenlose Software für Windows (Freeware). Der Quellcode wird nicht separat ve
 - Windows 10/11 (64 bits).
 - WebView2 Runtime (incluido con Microsoft Edge).
 - ffmpeg viene incluido (`bin/ffmpeg.exe`) — no hace falta instalarlo aparte (solo al ejecutar desde el código fuente se necesita ffmpeg en PATH).
-- Unos 1 GB de espacio libre en disco (el instalador ocupa 503,9 MB).
+- Unos 1 GB de espacio libre en disco (el instalador ocupa 503,7 MB).
 - Internet solo es necesario para actualizaciones, cuenta y sincronización en la nube; los modelos de IA, plugins, ffmpeg e interfaz ya están dentro del instalador: la edición y los módulos de IA funcionan sin conexión.
 
 ### Instalación
 
-1. Descarga el instalador `AudioZavod-Setup-0.024.exe` desde [bolik.online/audiozavod.php](https://bolik.online/audiozavod.php) (o por el enlace directo).
+1. Descarga el instalador `AudioZavod-Setup-0.026.exe` desde [bolik.online/audiozavod.php](https://bolik.online/audiozavod.php) (o por el enlace directo).
 2. Ejecuta el instalador — el programa se instala en `%LOCALAPPDATA%\Programs\AudioZavod` sin permisos de administrador y crea accesos directos en el menú Inicio (y, opcionalmente, en el escritorio). El instalador está en cinco idiomas; al desinstalar ofrece eliminar los datos del usuario.
 3. ffmpeg ya viene incluido — no hace falta instalarlo por separado.
 
-**Versión actual:** 0.024 (28.12.2026)
-**Tamaño del instalador:** 503 895 008 bytes (~503,9 MB)
-**SHA-256:** `1607dea41369e9208152e0e777baf618112710c954609e0ce7f8edddf9aa24b5`
+**Versión actual:** 0.026 (29.12.2026)
+**Tamaño del instalador:** 503 678 896 bytes (~503,7 MB)
+**SHA-256:** `62bd5db2beec9cf5a7135b888d02a6b47784bddcb66302eba8a92c0eac6401fe`
 
 Comprobar el hash en PowerShell:
 
 ```powershell
-Get-FileHash .\AudioZavod-Setup-0.024.exe -Algorithm SHA256
+Get-FileHash .\AudioZavod-Setup-0.026.exe -Algorithm SHA256
 ```
 
 ### Comentarios
@@ -324,7 +334,7 @@ Software gratuito para Windows (freeware). El código fuente no se publica por s
 
 **AudioZavod** 是一款免费的 Windows 本地 AI 音频编辑器：无损多轨编辑、11 种内置效果器、VST3 与 VST2 插件、自动化、麦克风录音，以及 AI 模块——Whisper 转录、删除静音、降噪、分轨、混音分析和配音。所有处理都在你的电脑上完成，文件不会上传到任何地方。
 
-**下载：** [网站页面](https://bolik.online/audiozavod.php) · [0.024 安装程序](https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.024.exe) · [版本清单](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
+**下载：** [网站页面](https://bolik.online/audiozavod.php) · [0.026 安装程序](https://bolik.online/Utilits/Audio_zavod/AudioZavod-Setup-0.026.exe) · [版本清单](https://bolik.online/Utilits/Audio_zavod/version.json) · [GitHub](https://github.com/bolichik-hue/AudioZavod)
 
 ### 功能
 
@@ -338,15 +348,17 @@ Software gratuito para Windows (freeware). El código fuente no se publica por s
 - **麦克风录音：** 录音时播放其他音轨，并可校准录音偏移。
 - **导出：** WAV、MP3、FLAC、OGG；峰值或 LUFS 响度归一化（BS.1770-4）；每条音轨单独导出（ZIP）；ID3/Vorbis 标签与 RIFF INFO、由标记生成章节、MP3/FLAC/WAV 封面。
 - **精确预览：** 启用 VST 插件或效果自动化时，混音在服务端渲染，听感与导出完全一致。
+- **从光标处播放（0.025）：** 点击音轨放置光标，空格键从光标或选区开始播放，“▶ 从位置”工具（P）、点击跳转和自动滚动。
 - **频谱图** 叠加在时间线片段上。
 - **批处理：** 文件队列——删除静音、LUFS 归一化、转换，结果打包为 ZIP。
 - **模板与预设：** “播客”“YouTube”“流媒体”项目模板；导出预设。
 - **账号与云同步：** 通过 bolik.online 登录（device flow），同步项目 JSON 和媒体文件。
 - **原生输出：** 通过 sounddevice（PortAudio）使用 WASAPI exclusive / ASIO。
 - **命令行：** `scripts/az_cli.py` — `process`、`trim`、`batch`、`midi`、`markers`。
-- **Windows 安装程序：** `AudioZavod-Setup-0.024.exe` 无需管理员权限即可安装到 `%LOCALAPPDATA%\Programs\AudioZavod`；ffmpeg 已内置（`bin/ffmpeg.exe`），无需额外安装。
+- **Windows 安装程序：** `AudioZavod-Setup-0.026.exe` 无需管理员权限即可安装到 `%LOCALAPPDATA%\Programs\AudioZavod`；ffmpeg 已内置（`bin/ffmpeg.exe`），无需额外安装。
 - **数字签名：** 安装程序和 exe 使用 Authenticode 签名（自签名证书 `Bolik.inc`）。
-- **深色与浅色主题：** 通过顶栏的 ☀/☾ 按钮切换，选择会被保存。
+- **深色、浅色与跟随系统主题：** 通过顶栏的 ☀/☾ 按钮切换，选择会被保存。
+- **焕新界面（0.026）：** 精简工具栏与“⋯ 更多”菜单和统一 SVG 图标、带搜索的效果面板、界面设置（跟随系统主题、密度、强调色、检查器宽度与可见性、Tab 隐藏面板）、首次启动引导、片段快捷操作和 64 px 紧凑音轨。
 - **更新：** 程序内更新会下载安装程序；支持带重启的静默自动更新和版本回退，并校验 SHA-256。
 - **5 种语言的完整本地化：** 全部界面、消息、提示、内置帮助和 Canvas——俄语、英语、德语、西班牙语、中文。
 - **在线转换器** 位于程序页面：在浏览器中运行，文件不会上传到服务器。
@@ -356,23 +368,23 @@ Software gratuito para Windows (freeware). El código fuente no se publica por s
 - Windows 10/11（64 位）。
 - WebView2 Runtime（随 Microsoft Edge 安装）。
 - ffmpeg 已内置（`bin/ffmpeg.exe`），无需单独安装（仅从源码运行时才需要 PATH 中的 ffmpeg）。
-- 约 1 GB 可用磁盘空间（安装程序 503.9 MB）。
+- 约 1 GB 可用磁盘空间（安装程序 503.7 MB）。
 - 仅在更新、账号和云同步时需要联网；AI 模型、插件、ffmpeg 和界面已包含在安装程序内——编辑和 AI 模块可离线运行。
 
 ### 安装
 
-1. 从 [bolik.online/audiozavod.php](https://bolik.online/audiozavod.php)（或直链）下载安装程序 `AudioZavod-Setup-0.024.exe`。
+1. 从 [bolik.online/audiozavod.php](https://bolik.online/audiozavod.php)（或直链）下载安装程序 `AudioZavod-Setup-0.026.exe`。
 2. 运行安装程序——程序会无需管理员权限安装到 `%LOCALAPPDATA%\Programs\AudioZavod`，并在「开始」菜单中创建快捷方式（可选创建桌面快捷方式）。安装程序支持 5 种语言；卸载时会询问是否删除用户数据。
 3. ffmpeg 已内置——无需单独安装。
 
-**当前版本：** 0.024（28.12.2026）
-**安装程序大小：** 503 895 008 字节（约 503.9 MB）
-**SHA-256：** `1607dea41369e9208152e0e777baf618112710c954609e0ce7f8edddf9aa24b5`
+**当前版本：** 0.026（29.12.2026）
+**安装程序大小：** 503 678 896 字节（约 503.7 MB）
+**SHA-256：** `62bd5db2beec9cf5a7135b888d02a6b47784bddcb66302eba8a92c0eac6401fe`
 
 在 PowerShell 中校验：
 
 ```powershell
-Get-FileHash .\AudioZavod-Setup-0.024.exe -Algorithm SHA256
+Get-FileHash .\AudioZavod-Setup-0.026.exe -Algorithm SHA256
 ```
 
 ### 反馈
